@@ -1,4 +1,5 @@
 import type { Question } from "./types";
+import { expansionQuestions } from "./expansion";
 import { questions as juniorAiBasics } from "./junior-ai-basics";
 import { questions as juniorGenai } from "./junior-genai";
 import { questions as seniorAiTech } from "./senior-ai-tech";
@@ -15,6 +16,7 @@ const banks: Record<string, Question[]> = {
   "senior-ml": seniorMl,
   "aiot-junior-basics": aiotJuniorBasics,
   "aiot-junior-iot": aiotJuniorIot,
+  ...expansionQuestions,
 };
 
 export const getQuestions = (subjectId: string): Question[] => banks[subjectId] ?? [];

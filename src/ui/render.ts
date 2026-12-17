@@ -7,6 +7,7 @@ import type { Choice, QuestionFigure } from "../data/types";
 import type { Subject } from "../domain/catalog";
 import { certs, getLevels, getSubjects, subjects } from "../domain/catalog";
 import { getBankStats, getQuestions, getTopicCounts } from "../data/index";
+import { expansionSources } from "../data/expansion";
 import { getStudyGuide } from "../data/studyGuide";
 import type { Cert, Level } from "../data/types";
 import type { CodeCard, CodeDataset, CodePipeline, CodeSheet, CodeWalkLine, CodeWalkthrough } from "../data/codeSheet.types";
@@ -65,7 +66,7 @@ export const renderSubjectCard = (subject: Subject, stats: BankStats): string =>
         <span class="subject-code">${escapeHtml(subject.code)}</span>
         <span class="subject-name">${escapeHtml(subject.name)}</span>
         <span class="subject-stats">尚無題目</span>
-        <span class="subject-time">作答時間 ${subject.durationMinutes} 分鐘</span>
+        <span class="subject-time">${subject.assessment ? `115 年官方：${escapeHtml(subject.assessment)}・` : "作答時間 "}${subject.durationMinutes} 分鐘</span>
       </div>
     `;
   }
@@ -74,7 +75,7 @@ export const renderSubjectCard = (subject: Subject, stats: BankStats): string =>
       <span class="subject-code">${escapeHtml(subject.code)}</span>
       <span class="subject-name">${escapeHtml(subject.name)}</span>
       <span class="subject-stats">${bankStatsText(stats)}</span>
-      <span class="subject-time">作答時間 ${subject.durationMinutes} 分鐘</span>
+      <span class="subject-time">${subject.assessment ? `115 年官方：${escapeHtml(subject.assessment)}・` : "作答時間 "}${subject.durationMinutes} 分鐘</span>
     </button>
   `;
 };
@@ -377,6 +378,10 @@ export const renderCert = (cert: Cert): string => {
 };
 
 export const renderLevel = (cert: Cert, level: Level): string => {
+  const note = cert === "3dp"
+    ? level === "senior" ? "115 年範圍：L22 必考，L24／L25 術科擇一。線上自編練習不等同實作鑑定。"
+      : "本組涵蓋兩門學科。115 年簡章：科目一必考，科目二學科、科目三材料擠製術科及科目四光聚合術科擇一。"
+    : undefined;
   const cards = getSubjects(cert, level)
     .map((s) => renderSubjectCard(s, getBankStats(s.id)))
     .join("");
@@ -385,12 +390,13 @@ export const renderLevel = (cert: Cert, level: Level): string => {
       <button class="back" data-nav="back">${chevronLeftIcon}返回</button>
       <h1>${levelName(level)}</h1>
     </header>
-    <main class="subject-list">${cards}</main>
+    <main class="subject-list">${note ? `<p class="mode-note">${escapeHtml(note)}</p>` : ""}${cards}</main>
   `;
 };
 
 export type ModePickerView = {
   subjectName: string;
+  subjectId?: string;
   drillCount: number;
   drillProgressText?: string;
   practice?: { count: number; progressText?: string };
@@ -405,6 +411,7 @@ const PASS_CORRECT = Math.ceil(examRules.passScore / examRules.pointsPerQuestion
 
 export const renderModePicker = ({
   subjectName,
+  subjectId,
   drillCount,
   drillProgressText,
   practice,
@@ -419,12 +426,18 @@ export const renderModePicker = ({
            <p>${examRules.totalQuestions} 題・${durationMinutes ? `限時 ${durationMinutes} 分鐘` : "計時"}・${examRules.passScore} 分及格</p>
            <p class="mode-card-rule">最多可失分 ${examRules.maxWrongToPass} 題（答對 ${PASS_CORRECT} 題即及格）</p>
          </button>`
-      : `<p class="mode-note">官方尚未公告題數與配分，暫不提供模擬考試。</p>`}
+      : `<p class="mode-note">${subjectId && expansionSources[subjectId] ? "本站提供自編單選練習，這一組未提供正式題型模擬考。" : "官方尚未公告題數與配分，暫不提供模擬考試。"}</p>`}
     <button class="mode-card" data-mode="drill">
       <h2>刷題練習</h2>
       <p>全部 ${drillCount} 題・即時對錯與詳解・不計時</p>
       ${drillProgressText ? `<p class="drill-progress-hint">${escapeHtml(drillProgressText)}</p>` : ""}
     </button>
+    ${subjectId && expansionSources[subjectId] ? `
+      <section aria-label="iPAS 官方資料">
+        <p><strong>iPAS 官方資料（由官網開啟）</strong></p>
+        <ul>${expansionSources[subjectId].map(({ title, url }) =>
+          `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a></li>`).join("")}</ul>
+      </section>` : ""}
     ${practice && practice.count > 0 ? `
       <button class="mode-card" data-mode="practice">
         <h2>新題庫練習</h2>
@@ -934,7 +947,7 @@ const subjectLabel = (subject: Subject): string =>
 
 /** 標籤要對得上出處：五科是官方學習指引的重構，AIoT 是備考 syllabus 的整理。不要統一成同一個字。 */
 const notesLabelFor = (subject: Subject): string =>
-  subject.cert === "aiot" ? "備考整理" : "學習指引整理";
+  subject.cert === "aiap" ? "學習指引整理" : "備考整理";
 
 /**
  * 節標題前的「3.1」「4.2」是官方學習指引的章節號碼（第 1、2 章是報考資格與職能基準，內容從第 3 章起），

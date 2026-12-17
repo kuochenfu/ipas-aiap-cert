@@ -2,6 +2,8 @@
  * 官方《評鑑內容範圍》的評鑑內容節點，與新題庫（practice）各節點的題數配額。
  * 來源：AI應用規劃師能力鑑定_評鑑內容範圍參考（115.02）。
  */
+import { expansionNodes } from "../data/expansion";
+
 export type AssessmentTopic = {
   code: string;
   name: string;
@@ -185,6 +187,7 @@ export const allNodes: Record<string, AssessmentNode[]> = {
   ),
   ...seniorNodes,
   ...aiotNodes,
+  ...expansionNodes,
 };
 
 export const topicLabel = (topic: AssessmentTopic | AssessmentNode): string =>
@@ -199,7 +202,7 @@ export const practiceTotal = (subjectId: string): number =>
  * 主題徽章與刷題的節點統計都以此判斷，務必只留這一處定義。
  */
 export const isTopicClassified = (topic: string): boolean =>
-  /^L\d{5} /.test(topic) || /^[AB]\d\.\d /.test(topic);
+  /^L\d{5} /.test(topic) || /^[AB]\d\.\d /.test(topic) || /^(3DP-L|ISE-I)\d{2}\.\d{2} /.test(topic);
 
 /**
  * 題目的 topic 是否屬於學習主題頁上的某個主題碼。

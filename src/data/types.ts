@@ -1,7 +1,7 @@
 import type { StudyVisual } from "./studyVisuals.types";
 
-/** 本站涵蓋的兩張證照：AI 應用規劃師、AIoT 應用工程師。 */
-export type Cert = "aiap" | "aiot";
+/** 證照識別碼供導航與學習進度使用，不改既有 ID。 */
+export type Cert = "aiap" | "aiot" | "3dp" | "ise";
 
 export type Level = "junior" | "senior";
 

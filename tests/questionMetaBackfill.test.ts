@@ -16,11 +16,14 @@ import type { QuestionArchetype } from "../src/data/types";
  * 但仍記錄一條下限：L3＋L4 至少要佔兩成，低於此代表回填可能整批標得太保守。
  */
 
+// 新增證照的入門練習尚無逐題認知層級標註；不要推測或偽填回填資料。
+const legacySubjects = subjects.filter(({ cert }) => cert === "aiap" || cert === "aiot");
+
 const LEVELS = new Set(Object.keys(cognitiveLevelLabels));
 const ARCHETYPES = new Set(Object.keys(archetypeLabels));
 
 describe("原題庫的 meta 回填", () => {
-  for (const subject of subjects) {
+  for (const subject of legacySubjects) {
     const questions = getQuestions(subject.id);
     if (questions.length === 0) continue;
 
@@ -45,7 +48,7 @@ describe("原題庫的 meta 回填", () => {
   }
 
   it("全題庫的 L3＋L4 佔比不低於兩成", () => {
-    const all = subjects.flatMap((subject) => getQuestions(subject.id));
+    const all = legacySubjects.flatMap((subject) => getQuestions(subject.id));
     const higher = all.filter((question) => {
       const level = question.meta!.cognitiveLevel;
       return level === "L3" || level === "L4";
@@ -56,7 +59,7 @@ describe("原題庫的 meta 回填", () => {
   it("題型原型不會退化成只有一兩種", () => {
     // 回填若整批偷懶標成同一型，診斷表就失去意義。
     const used = new Set<QuestionArchetype>();
-    for (const subject of subjects) {
+    for (const subject of legacySubjects) {
       for (const question of getQuestions(subject.id)) used.add(question.meta!.archetype);
     }
     expect(used.size).toBeGreaterThanOrEqual(8);

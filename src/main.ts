@@ -965,6 +965,7 @@ function renderView() {
     const subject = getSubject(session.subjectId);
     app.innerHTML = renderModePicker({
       subjectName: subject?.name ?? "",
+      subjectId: subject?.id,
       drillCount: bank.length,
       drillProgressText: hintFor(bank, session.subjectId),
       practice,
@@ -1078,6 +1079,7 @@ function beginDrill(bank: Question[]) {
 }
 
 function startMode(token: ModeToken) {
+  if (token === "exam" && !getSubject(session.subjectId)?.mockExam) return;
   // 從模式選單正常進場一律是整科範圍；殘留的節點限定會讓題庫莫名只剩幾題。
   session.topicScope = undefined;
   session.mode = token === "exam" ? "exam" : "drill";
@@ -1101,7 +1103,8 @@ function startMode(token: ModeToken) {
 }
 
 function startExamPaper(paperIndex: number) {
-  const subject = getSubject(session.subjectId)!;
+  const subject = getSubject(session.subjectId);
+  if (!subject?.mockExam || session.view !== "paper") return;
   const bank = getQuestions(session.subjectId);
   session.paperIndex = paperIndex;
   session.questions = buildMockPaper(bank, session.subjectId, paperIndex);

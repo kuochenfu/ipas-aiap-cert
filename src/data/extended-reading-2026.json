@@ -1,0 +1,348 @@
+[
+  {
+    "id": "nextdent-eu",
+    "subjects": [
+      "3dp-l11:l112",
+      "3dp-l21:L22203"
+    ],
+    "date": "2026-04-28",
+    "status": "商業上市公告",
+    "title": "多材料噴射列印假牙：從成形到醫材流程",
+    "summary": "3D Systems 公告特定假牙基底與牙齒材料，以及 NextDent 300 印表機組成的工作流程取得歐盟 MDR Class IIa 認證；公司公布歐洲商售自 5 月 4 日開始。",
+    "scenario": "牙技所要製作患者專用全口活動假牙，可按已驗證的工作流程在同一次列印中製作基底與牙齒，再做修整。",
+    "limits": "這是廠商對特定產品及歐盟市場的公告，不是台灣核准、臨床優於傳統作法或所有牙科樹脂的通用認證。FDA 的對照文件是 2024 年，不是 2026 年新核准。",
+    "trend": "可觀察牙技所能否縮短整體交件時間，以及成品重作率、批次追溯是否改善，不只看機器列印時間。",
+    "question": "這個案例屬材料噴射（MJ）還是液槽光聚合（VPP）？",
+    "answer": "MJ。從噴頭沉積材料；不能以『用光固化』判定是 VPP，也不能用案例替代 L25 術科。",
+    "sources": [
+      {
+        "title": "3D Systems｜歐洲上市與特定認證範圍",
+        "url": "https://www.3dsystems.com/press-releases/3d-systems-secures-class-iia-eu-mdr-certification-nextdentr-jetted-denture-solution",
+        "locator": "正文 2026-04-28、前段與產品工作流程"
+      },
+      {
+        "title": "FDA｜K241071 美國較早期 510(k)",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241071.pdf",
+        "locator": "第 1 頁，2024-09-04"
+      }
+    ]
+  },
+  {
+    "id": "hp-mjf",
+    "subjects": [
+      "3dp-l11:l112",
+      "3dp-l12:l123",
+      "3dp-l21:L22202"
+    ],
+    "date": "2026-11-17",
+    "status": "產品計畫",
+    "title": "HP 聚合物粉末床：把追溯和後處理算進成本",
+    "summary": "HP 在 Formnext 說明 MJF 1200 初期支援 PA 12，與清潔及表面處理解決方案搭配；另宣布 5600 系列專用的 Dual Tone 可在件上形成識別標記。",
+    "scenario": "少量多樣的設備外殼或維修備品，可先比較既有外包與內製。除了列印，也要計入清粉、修整、檢驗與不合格品。",
+    "limits": "HP 公告 MJF 1200 預計 2027 年 1 月選定客戶供貨、4 月一般供貨；Dual Tone 預計 2027 年春季，限指定設備和耗材。不是查核日已普遍出貨，也非台灣供貨或良率證明。",
+    "trend": "可追蹤內建標識能否取代二次打標，以及每件合格零件的總成本是否下降。",
+    "question": "設備單次印件數增加，但清粉成為瓶頸，應以什麼指標比較改善？",
+    "answer": "看整體交期、最慢工站的產出，以及合格件總成本；不要只看機台標稱速度。",
+    "sources": [
+      {
+        "title": "HP｜Formnext 2026 原廠公告",
+        "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-advances-additive-manufacturing-at-formnext-2026.html",
+        "locator": "MJF 1200、Production Economics 和 Dual Tone 段落"
+      }
+    ]
+  },
+  {
+    "id": "bmw-production",
+    "subjects": [
+      "3dp-l11:l111",
+      "3dp-l12:l121",
+      "3dp-l21:L22202"
+    ],
+    "date": "2026-07-15",
+    "status": "現場使用＋後續計畫",
+    "title": "BMW：先把列印用在產線治具，再評估車上零件量產",
+    "summary": "BMW 2026 年原廠報導展示慕尼黑工廠已用的列印機械手臂夾具，並把電弧送線積層（WAAM）的車輛測試與 2027 年規劃的量產分開說明。",
+    "scenario": "產線更換外型不同的機殼，廠內可先試作專用夾具；在投入正式生產前，核對夾持重複性、重量、變形及使用壽命。",
+    "limits": "原廠案例不代表任何用途都更便宜。工廠治具已用，不等於 WAAM 車用件在 2026 年已經量產。",
+    "trend": "值得追蹤分散製造的版本控制與跨廠驗收。縮短治具交期有價值，但要避免不同站點印出不相容版本。",
+    "question": "治具和車載零件可以沿用同一套允收標準嗎？",
+    "answer": "不能。先按功能、使用風險和載荷定義不同的量測、壽命測試與變更審查。",
+    "sources": [
+      {
+        "title": "BMW Group｜2026 工業應用與 WAAM 時程",
+        "url": "https://www.bmwgroup.com/en/news/allgemein/2026/additive-manufacturing.html",
+        "locator": "15 July 2026；WAAM approaches series production、慕尼黑工廠夾具圖"
+      }
+    ]
+  },
+  {
+    "id": "ornl-feedback",
+    "subjects": [
+      "3dp-l12:l122",
+      "3dp-l21:L22102",
+      "3dp-l22:L24102",
+      "3dp-l22:L24104"
+    ],
+    "date": "2026-07-25",
+    "status": "同儕審查實驗",
+    "title": "大型材料擠製：熱影像回授改變層間時間",
+    "summary": "ORNL 合作研究以熱影像與機器視覺量測前一層溫度，再調整列印進給速度。木粉填充 PLA 實驗中，125°C 目標下穩態量測為 124.3 ± 1.8°C。",
+    "scenario": "大型工裝列印時，前一層太冷可能黏合不足，太熱可能變形。可比較固定參數和回授控制，再量測尺寸與實際層間強度。",
+    "limits": "結果來自特定大型平台、材料與試驗。溫度控制穩定不等於零件已通過強度驗收；不可照搬其數值到桌上型機器或其他料。",
+    "trend": "下一步可看跨幾何、跨批次的重現性，以及是否真的改善合格率而不僅是溫度曲線。",
+    "question": "如果你要證明調整有效，只有熱影像變穩夠嗎？",
+    "answer": "不夠。固定材料與擺向，設基準組、做重複試驗，再以功能尺寸和層間性能驗證。",
+    "sources": [
+      {
+        "title": "Additive Manufacturing｜實驗原文公開摘要",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2214860426002861",
+        "locator": "Abstract；DOI 10.1016/j.addma.2026.105360；出版社可能依網路環境限制讀取。"
+      },
+      {
+        "title": "Crossref｜出版社登錄的 DOI 書目備用",
+        "url": "https://api.crossref.org/works/10.1016/j.addma.2026.105360",
+        "locator": "JSON 書目，供核對作者與出版資料；不含研究結論。"
+      }
+    ]
+  },
+  {
+    "id": "nist-spatter",
+    "subjects": [
+      "3dp-l12:l122",
+      "3dp-l21:L22103"
+    ],
+    "date": "2026-07-05",
+    "status": "同儕審查實驗",
+    "title": "金屬粉床熔融：監看熔池飛濺不是驗收本身",
+    "summary": "NIST 研究在一次單層實驗中保存飛濺顆粒的落點，再量測其尺寸與形貌，以補足只靠製程影像可能漏掉顆粒的限制。",
+    "scenario": "工程師可把異常影像當作重點檢查的線索，並與成形後的表面或品質量測對照，建立可追溯的判定依據。",
+    "limits": "實驗展示量測方法，不是跨機台、跨材料通用的允收門檻；看見訊號不表示已確認成品缺陷，未看見也不表示沒有。",
+    "trend": "值得追蹤製程訊號與成品缺陷能否建立跨批次、跨設備且有不確定度的對照。",
+    "question": "更靈敏的相機可以直接取消最終品質檢驗嗎？",
+    "answer": "不能。先證明訊號與缺陷的關聯、誤判率和可重現性，再依既定資格驗證與驗收規範決定用途。",
+    "sources": [
+      {
+        "title": "NIST｜飛濺尺寸、形貌與落點實驗",
+        "url": "https://www.nist.gov/publications/captured-high-fidelity-measurements-spatter-sizes-shapes-and-landing-sites-within-laser",
+        "locator": "Abstract；DOI 10.1016/j.addma.2026.105303"
+      }
+    ]
+  },
+  {
+    "id": "nist-vpp",
+    "subjects": [
+      "3dp-l11:l112",
+      "3dp-l23:L25101",
+      "3dp-l23:L25103",
+      "3dp-l23:L25104"
+    ],
+    "date": "2026-06-10",
+    "status": "官方研討會報告",
+    "title": "液槽光聚合：從精度走向量測、後處理與安全",
+    "summary": "NIST 在 2026 年發布 2025 年研討會報告，整理液槽光聚合的新材料、量測、安全、標準，以及體積式列印的研究方向。",
+    "scenario": "要為小型精密件確立流程，可記錄樹脂批號、曝光與清洗／後固化條件，再用樣件確認尺寸和功能。",
+    "limits": "報告是在整理研究與標準化議題，不是最終標準、特定樹脂安全證明或體積式技術已量產的證據。",
+    "trend": "值得追蹤一致的材料表徵、共用量測方法，和跨機台的可重現性；體積式列印仍要看實際材料與品質驗證。",
+    "question": "一件 VPP 工件剛洗完尺寸合格，可以跳過後固化與重測嗎？",
+    "answer": "不能由一次量測推論；依材料與機台規程後處理，確認後固化引起的尺寸或性能變化並記錄。",
+    "sources": [
+      {
+        "title": "NIST AMS 100-78｜研討會原始報告",
+        "url": "https://www.nist.gov/publications/photopolymer-additive-manufacturing-2025-workshop-report-building-unified-vision",
+        "locator": "Abstract；報告 Panels II–IV"
+      }
+    ]
+  },
+  {
+    "id": "vpp-force-feedback",
+    "subjects": [
+      "3dp-l23:L25102",
+      "3dp-l23:L25103"
+    ],
+    "date": "2026-06-05",
+    "status": "同儕審查實驗",
+    "title": "DLP 列印：用力感測看見每層分離反應",
+    "summary": "一項受台灣國科會資助的研究在客製 DLP 設備整合力感測，量測成形層離開槽底時的分離力與壓縮力，再依回授調整分離、回位速度與樹脂回流時間。",
+    "scenario": "薄壁樣件若常在相近位置失敗，可先固定樹脂、校正與後處理，檢查支撐、單層截面與分離過程，而不是盲目延長曝光。",
+    "limits": "驗證使用客製設備，不能保證一般桌上型機可套用；公開摘要與可讀正文足以確認方法，未從此推導跨機良率。",
+    "trend": "可觀察更多機台是否提供層級感測資料，以及這些訊號是否能跨幾何、材料及設備重現。",
+    "question": "分離力異常就能判定曝光不足嗎？",
+    "answer": "不能。樹脂黏度、截面、剝離速度和支撐也可能影響結果；需以受控比較和成品驗收確認。",
+    "sources": [
+      {
+        "title": "Additive Manufacturing｜DLP 力感測與回授原始論文",
+        "url": "https://www.sciencedirect.com/science/article/pii/S221486042600179X",
+        "locator": "公開摘要、Introduction 末段與 Funding；DOI 10.1016/j.addma.2026.105253；出版社可能依網路環境限制讀取。"
+      },
+      {
+        "title": "Crossref｜出版社登錄的 DOI 書目備用",
+        "url": "https://api.crossref.org/works/10.1016/j.addma.2026.105253",
+        "locator": "JSON 書目，供核對作者與出版資料；不含研究結論。"
+      }
+    ]
+  },
+  {
+    "id": "jal-passkeys",
+    "subjects": [
+      "ise-i11:access",
+      "ise-i12:systems"
+    ],
+    "date": "2026-12-02",
+    "status": "已上線案例",
+    "title": "日本航空 Passkeys：登入抗網路釣魚，註冊仍要保護",
+    "summary": "FIDO Alliance 案例記載 JAL Mileage Bank 2026 年 4 月在網站導入 Passkeys，7 月底涵蓋 JAL App 與 JMB App；JAL 自有頁面也顯示其登入與註冊操作。",
+    "scenario": "會員可用裝置或密碼管理工具中的通行金鑰登入。系統設計要同時評估首次綁定、裝置遺失、復原與支援流程。",
+    "limits": "JAL 的註冊仍需 SMS OTP；服務依市場、裝置和平台而異。來源不支持已完全移除密碼、全區開放或不會發生帳號接管。",
+    "trend": "可比較登入導入率和復原／客服路徑的風險，避免只強化登入而留下更弱的備援流程。",
+    "question": "新登入採 Passkeys，客服復原仍能只憑一組容易外洩的資料重設，這樣就安全了嗎？",
+    "answer": "不能只看登入強度；要把註冊與復原也視為身分驗證，按風險加強並留存稽核紀錄。",
+    "sources": [
+      {
+        "title": "JAL｜正式登入與註冊說明（日文）",
+        "url": "https://www.jal.co.jp/jp/ja/jmb/jmb-login/passkey/",
+        "locator": "「パスキーご利用時の注意点」第 1 項"
+      },
+      {
+        "title": "FIDO Alliance｜JAL 參與的部署案例",
+        "url": "https://fidoalliance.org/jal-achieves-both-stronger-phishing-defense-and-an-improved-customer-experience-with-passkeys/",
+        "locator": "發布日期、Challenges Before Passkey Adoption、Challenges and Solutions"
+      }
+    ]
+  },
+  {
+    "id": "nist-pqc",
+    "subjects": [
+      "ise-i11:access",
+      "ise-i12:emerging",
+      "ise-i21:risk"
+    ],
+    "date": "2026-12-03",
+    "status": "最終報告＋後續聲明",
+    "title": "後量子密碼：先盤點，再按風險排遷移",
+    "summary": "NIST 2026 年 10 月發布 IR 8547 最終版，說明從量子脆弱演算法轉向 PQC 的做法；12 月 3 日另建議優先加速高風險、關鍵系統的遷移，並表示將修訂淘汰時程。",
+    "scenario": "企業可盤點憑證、VPN、裝置簽章、長期保密資料與外部依賴，記錄誰負責、能何時更新，再按影響與資料壽命安排試點。",
+    "limits": "12 月聲明的預告不是已發布的普遍期限；NIST 的美國聯邦遷移脈絡也不是台灣所有企業的法定時程。",
+    "trend": "可觀察新版時程、供應商相容性以及裝置是否能換演算法而不重做整個系統。",
+    "question": "只能先處理一項，長期敏感資料或可短期汰換的低風險工具，如何決策？",
+    "answer": "以保密年限、影響、曝險和遷移依賴排序；先盤點，再說明高優先項目的理由與相容性驗證方式。",
+    "sources": [
+      {
+        "title": "NIST｜IR 8547 最終版",
+        "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+        "locator": "Date Published、Abstract"
+      },
+      {
+        "title": "NIST｜12 月 3 日後續聲明",
+        "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+        "locator": "對 PQC 及修訂時程的原文聲明"
+      }
+    ]
+  },
+  {
+    "id": "nist-semiconductor",
+    "subjects": [
+      "ise-i11:risk",
+      "ise-i21:isms",
+      "ise-i21:arch",
+      "ise-i22:ops"
+    ],
+    "date": "2026-12-02",
+    "status": "官方第二版草案",
+    "title": "半導體製造資安：用 CSF 2.0 連結風險與產線可用性",
+    "summary": "NIST IR 8546 第二版公開草案為半導體製造提供自願、風險導向的 CSF 2.0 社群設定檔；公開徵詢截至 2027 年 3 月 4 日。",
+    "scenario": "以晶圓廠為自編情境，可針對設備維護帳號、製程資料與 IT／OT 邊界定義責任、盤點證據和變更窗口。",
+    "limits": "這是討論稿，不是台灣法規、通過認證的證明或任何晶圓廠的實際部署成果。",
+    "trend": "可追蹤最終版本，以及採用者是否能用復原演練、帳號複核與停機控制證明控制有效。",
+    "question": "供應商需遠端維修，但不能犧牲產線可用性，該留下哪些可稽核的控制？",
+    "answer": "定義核准變更窗口、限時和最小權限、操作紀錄、回復計畫及演練證據。",
+    "sources": [
+      {
+        "title": "NIST CSRC｜IR 8546 第二版公開草案",
+        "url": "https://csrc.nist.gov/pubs/ir/8546/2pd",
+        "locator": "Date Published、Comments Due、Abstract"
+      }
+    ]
+  },
+  {
+    "id": "asd-agent-governance",
+    "subjects": [
+      "ise-i12:emerging",
+      "ise-i21:arch",
+      "ise-i22:review"
+    ],
+    "date": "2026-12-11",
+    "status": "官方防禦指引",
+    "title": "AI Agent 資安：在工具層落實權限，而不只寫提示詞",
+    "summary": "澳洲 ASD 12 月 11 日宣布更新跨國 Agentic AI 安全採用指引，紐西蘭 NCSC 隨後以聯署機關身分發布。指引討論如何治理代理程式的資料、工具權限、人工核准與監控。",
+    "scenario": "自編情境：產線 QA 助手可讀測試摘要並起草工單；寫入放行結果或修改合格門檻需由工具層阻擋，另由真人授權。",
+    "limits": "這是防禦與治理指引，不是產品部署案例、合規證書或措施有效性的統計結論。",
+    "trend": "可觀察組織是否具備每個 Agent 的責任人、可撤權限、可追蹤操作與異常回復演練。",
+    "question": "提示詞寫『不能改放行結果』，但工具仍有寫入權限，何處才是可靠控制點？",
+    "answer": "在執行工具前強制驗證身分與權限，預設唯讀；高影響操作另做獨立核准與稽核。",
+    "sources": [
+      {
+        "title": "紐西蘭 NCSC｜跨國共同指引與修訂說明",
+        "url": "https://www.ncsc.govt.nz/protect-your-organisation/careful-adoption-of-agentic-ai-services-2/",
+        "locator": "12 月 14 日聯署發布，確認文件版本與共同發布單位"
+      },
+      {
+        "title": "加拿大資安中心｜聯合指引全文",
+        "url": "https://www.cyber.gc.ca/en/guidance/careful-adoption-agentic-ai",
+        "locator": "代理程式權限、監控與人工覆核；同一聯合指引的發布站"
+      }
+    ]
+  },
+  {
+    "id": "tw-sme-response",
+    "subjects": [
+      "ise-i11:continuity",
+      "ise-i12:operations",
+      "ise-i22:incident"
+    ],
+    "date": "2026-07-31",
+    "status": "台灣官方實務指引",
+    "title": "台灣資安署：中小企業的事件應變怎麼落地",
+    "summary": "資安署發布中小企業行動指引，將流程分為準備、偵測與應變、通報與外部溝通、復原與改善，並附六類情境、檢核清單與建議里程碑。",
+    "scenario": "自編桌上演練：同事通報帳號異常後，由事件負責人確認分級及通知路徑，保留時間與事證位置，再由系統負責人以測試帳號驗證復原。",
+    "limits": "指引的建議時限不是所有企業一律適用的法定期限；不代表某一家企業已採用或效果已經量測。",
+    "trend": "重點從工具是否已採購，移到事件有無人接手、備份能否真的恢復，以及事後改善能否結案。",
+    "question": "有備份檔案就能證明達成營運復原要求嗎？",
+    "answer": "不能。要做受控還原，量測恢復耗時（RTO）及可恢復到什麼資料時間點（RPO），並記錄結果。",
+    "sources": [
+      {
+        "title": "數發部資安署｜發布公告",
+        "url": "https://moda.gov.tw/ACS/press/news/press/20288",
+        "locator": "發布日期與四階段、六情境說明"
+      },
+      {
+        "title": "數發部資安署｜資安事件應變處理行動指引",
+        "url": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/am3hMoAbzH8POfs",
+        "locator": "前言與附件 1／2（檢核清單、建議時限）"
+      }
+    ]
+  },
+  {
+    "id": "eu-cra-srp",
+    "subjects": [
+      "ise-i11:continuity",
+      "ise-i21:isms",
+      "ise-i22:incident"
+    ],
+    "date": "2026-09-11",
+    "status": "已啟用通報平台",
+    "title": "歐盟 CRA：數位產品上市後的事件通報",
+    "summary": "歐盟執委會說明，2026 年 9 月 11 日起，適用範圍內的製造商應通報已遭利用的漏洞、或影響產品安全的嚴重事件。ENISA 單一通報平台同日開始運作。",
+    "scenario": "自編情境：一家公司將連網產品銷往歐盟，先釐清產品和角色是否在範圍內，再建立事件分級、聯絡窗口與值班交接。",
+    "limits": "不是每個弱點、每家台灣公司都有同樣義務。不能把製造商的日期套給開源軟體管理者；適用性須依相應條文、產品與角色判斷。",
+    "trend": "可觀察具歐盟市場的產品團隊如何將資安維護、通報演練與韌體更新納入上市後責任。",
+    "question": "產品團隊確認符合通報觸發條件後，能否等修補完成才通報？",
+    "answer": "不能以修好才通知為預設。執委會頁面列早期預警 24 小時、完整通知 72 小時；內部需能分階段保存事證與交接。",
+    "sources": [
+      {
+        "title": "歐盟執委會｜CRA 通報義務與已啟用平台",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
+        "locator": "Article 14、Single Reporting Platform、stewards 日期"
+      }
+    ]
+  }
+]

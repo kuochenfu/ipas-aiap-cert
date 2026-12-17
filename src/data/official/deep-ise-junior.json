@@ -1,0 +1,759 @@
+{
+  "docs": [
+    {
+      "id": "d08",
+      "cards": [
+        {
+          "title": "第 1 章：考科與評鑑內容",
+          "pages": "5",
+          "summary": "先依官方藍圖建立四個複習資料夾：管理概念、資產風險、存取及金鑰、事故及持續營運。容易混淆的術語適合用反例回想。",
+          "selfCheck": "不翻書寫出四大主題；把「還原演練」放到對應主題並說理由。"
+        },
+        {
+          "title": "第 2 章：參考書目",
+          "pages": "6",
+          "summary": "將參考書中的實務案例做成控制項對照表：風險、措施、責任人、驗證證據。參考資料可能有不同版本，以應考年度公告為準。",
+          "selfCheck": "任選兩個手邊的來源，記下版本及可用來釐清的概念。"
+        },
+        {
+          "title": "第 3 章：考科內容",
+          "pages": "7",
+          "summary": "用工作情境串連名詞，不以背答案取代判斷。先說清楚資產、暴露、受影響的安全特性，再討論控制。",
+          "selfCheck": "看到一筆異常的下載紀錄時，先描述需查證的三項資訊，不急著定性。"
+        },
+        {
+          "title": "第 4 章：資訊安全管理系統",
+          "pages": "8–42",
+          "summary": "把機密性、完整性、可用性與管理循環對照；隱私、法律遵循與智財都要求確認目的、權責、保護措施及紀錄，不只靠部署工具。",
+          "selfCheck": "若只有一份應徵履歷外傳，哪個安全目標受損？再分別指出流程與技術控制。"
+        },
+        {
+          "title": "第 5 章：資產與風險管理",
+          "pages": "43–60",
+          "summary": "盤點資產和擁有人，依業務影響分級；以可能性與影響排序，選規避、降低、分攤／移轉或接受。已採控制仍有剩餘風險。",
+          "selfCheck": "為委外薪資系統各舉一個風險降低和風險分攤的例子，說明剩餘風險由誰核准。"
+        },
+        {
+          "title": "第 6 章：存取控制、加解密與金鑰管理",
+          "pages": "61–79",
+          "summary": "認證確認身分，授權決定允許的動作，稽核保留線索；驗證來源與完整性的簽章與保護機密性的加密目標不同。金鑰要考慮發行、保管、輪替與撤銷。",
+          "selfCheck": "說明限時唯讀與永久管理員的差別；再說簽過的公開文件是否因此保密。"
+        },
+        {
+          "title": "第 7 章：事故管理與營運持續",
+          "pages": "80–99",
+          "summary": "先保全證據、通報與分級，再遏止、復原及檢討。RTO 是預期恢復時間，RPO 是可容忍的資料時間落差；可用性需以還原和切換演練驗證。",
+          "selfCheck": "若備份每晚一次，但 RPO 要求 15 分鐘，指出缺口並提出可驗證的改法。"
+        }
+      ]
+    },
+    {
+      "id": "d09",
+      "cards": [
+        {
+          "title": "第 1 章：考科與評鑑內容",
+          "pages": "5",
+          "summary": "把大綱拆成網路、系統／應用、維運及新興技術，並記下每種控制的適用層級。",
+          "selfCheck": "不看目錄說出四個主題，替每項各舉一個防護措施。"
+        },
+        {
+          "title": "第 2 章：參考書目",
+          "pages": "6",
+          "summary": "用書目補足技術背景，遇到新版術語時核對勘誤與應考年度範圍，不把舊版規則當現行要求。",
+          "selfCheck": "挑一個名詞，區分技術標準、實務設定與官方考試範圍。"
+        },
+        {
+          "title": "第 3 章：考科內容",
+          "pages": "7",
+          "summary": "閱讀時把技術對應到使用情境與驗證證據；考科內容強調從風險對應防禦，不只記產品名稱。",
+          "selfCheck": "替網路分區和權限審查各寫出一個可驗證的成功條件。"
+        },
+        {
+          "title": "第 4 章：網路與通訊安全",
+          "pages": "8–26",
+          "summary": "辨認網段及服務連線，區分隔離、身分驗證與傳輸保護；分區後仍須有明確流量規則，不能只看名稱或標籤。",
+          "selfCheck": "訪客網路不可到達公司系統，但可上網。指出應驗收的兩種連線結果。"
+        },
+        {
+          "title": "第 5 章：作業系統與應用程式安全",
+          "pages": "27–56",
+          "summary": "以最小權限、安全設定、補丁與服務縮減打底；應用程式在伺服端驗證授權，分開資料與指令，並依使用情境安全地呈現外部資料。",
+          "selfCheck": "一個網頁按鈕已隱藏，為什麼仍需要由伺服器驗證每次存取？"
+        },
+        {
+          "title": "第 6 章：資安維運技術",
+          "pages": "57–81",
+          "summary": "以暴露度、業務重要性及補償控制排修補順序；備份要定期還原，日誌要時間一致並限制存取，才能比對跨系統事件。",
+          "selfCheck": "若週日做完整備份、週三做差異備份，還原到週三需要哪些檔案？如何驗證？"
+        },
+        {
+          "title": "第 7 章：新興科技安全",
+          "pages": "82–113",
+          "summary": "比較雲端共擔責任、行動裝置工作資料隔離與物聯網設備憑證生命週期；把控制用於實際的資料和設備邊界。",
+          "selfCheck": "選雲端或物聯網情境，指出一項你仍必須承擔的控制責任。"
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "cards": [
+        {
+          "title": "115-2 管理概論：先完成 50 題再核對",
+          "pages": "1–12",
+          "summary": "計時完成 iPAS 官方原卷；本頁索引只保留答案字母、題號與 PDF 頁。訂正時以治理、風險、存取、事故四類整理，不僅記選項。",
+          "selfCheck": "挑三題改寫為「風險是什麼／哪種控制最合適／證據是什麼」三句話。"
+        }
+      ],
+      "paper": {
+        "entries": [
+          {
+            "number": 1,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 2,
+            "answer": "B",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 3,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 4,
+            "answer": "B",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 5,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 6,
+            "answer": "B",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 7,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 8,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 9,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 10,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 11,
+            "answer": "D",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 12,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 13,
+            "answer": "C",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 14,
+            "answer": "C",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 15,
+            "answer": "C",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 16,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 17,
+            "answer": "C",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 18,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 19,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 20,
+            "answer": "B",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 21,
+            "answer": "D",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 22,
+            "answer": "A",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 23,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 24,
+            "answer": "B",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 25,
+            "answer": "C",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 26,
+            "answer": "C",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 27,
+            "answer": "B",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 28,
+            "answer": "D",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 29,
+            "answer": "C",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 30,
+            "answer": "D",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 31,
+            "answer": "B",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 32,
+            "answer": "A",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 33,
+            "answer": "C",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 34,
+            "answer": "C",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 35,
+            "answer": "C",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 36,
+            "answer": "B",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 37,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 38,
+            "answer": "B",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 39,
+            "answer": "B",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 40,
+            "answer": "B",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 41,
+            "answer": "A",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 42,
+            "answer": "A",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 43,
+            "answer": "A",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 44,
+            "answer": "C",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 45,
+            "answer": "B",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 46,
+            "answer": "B",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 47,
+            "answer": "B",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 48,
+            "answer": "B",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 49,
+            "answer": "B",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 50,
+            "answer": "D",
+            "page": 12,
+            "kind": "single"
+          }
+        ],
+        "notes": "iPAS 官方公告 PDF 的答案欄與頁碼索引；共 50 題單選。不收錄官方原題文字，請開啟原卷作答，再回此核對答案。"
+      }
+    },
+    {
+      "id": "d11",
+      "cards": [
+        {
+          "title": "115-2 技術概論：以防禦觀點回顧",
+          "pages": "1–13",
+          "summary": "iPAS 官方原卷共 50 題；做完才開索引核對。訂正時優先辨識要防護的資產、控制的位置，以及可觀察的成功條件。",
+          "selfCheck": "選三個錯題的主題，分別寫下可以降低風險的防護與驗收條件。"
+        }
+      ],
+      "paper": {
+        "entries": [
+          {
+            "number": 1,
+            "answer": "D",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 2,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 3,
+            "answer": "B",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 4,
+            "answer": "B",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 5,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 6,
+            "answer": "A",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 7,
+            "answer": "B",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 8,
+            "answer": "A",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 9,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 10,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 11,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 12,
+            "answer": "D",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 13,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 14,
+            "answer": "B",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 15,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 16,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 17,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 18,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 19,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 20,
+            "answer": "B",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 21,
+            "answer": "D",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 22,
+            "answer": "B",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 23,
+            "answer": "C",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 24,
+            "answer": "D",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 25,
+            "answer": "B",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 26,
+            "answer": "A",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 27,
+            "answer": "C",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 28,
+            "answer": "B",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 29,
+            "answer": "A",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 30,
+            "answer": "A",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 31,
+            "answer": "B",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 32,
+            "answer": "B",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 33,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 34,
+            "answer": "A",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 35,
+            "answer": "B",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 36,
+            "answer": "C",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 37,
+            "answer": "A",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 38,
+            "answer": "D",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 39,
+            "answer": "B",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 40,
+            "answer": "C",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 41,
+            "answer": "A",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 42,
+            "answer": "C",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 43,
+            "answer": "B",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 44,
+            "answer": "C",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 45,
+            "answer": "B",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 46,
+            "answer": "B",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 47,
+            "answer": "C",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 48,
+            "answer": "B",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 49,
+            "answer": "B",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 50,
+            "answer": "C",
+            "page": 13,
+            "kind": "single"
+          }
+        ],
+        "notes": "iPAS 官方公告 PDF 的答案欄與頁碼索引；共 50 題單選。不收錄官方原題文字，請開啟原卷作答，再回此核對答案。"
+      }
+    },
+    {
+      "id": "d15",
+      "cards": [
+        {
+          "title": "管理概論勘誤：系統概念與行動媒體",
+          "pages": "1",
+          "summary": "管理指引 p.18 修正竄改例句的用字；p.31 更正該題答案為 D，解析標準名稱為 ISO/IEC 27018，聚焦雲端個人資料保護；p.50 補正題幹對可移除媒體的指涉。",
+          "selfCheck": "查管理指引 p.31，再用一句話分清組織管理系統與雲端個資控制的用途。"
+        },
+        {
+          "title": "管理概論勘誤：簽章、事件及備份",
+          "pages": "1–2",
+          "summary": "管理指引 p.77 更正數位信封英文，p.78 修正 ElGamal 拼字；p.86 補充支付贖金不保證解密；p.87–88 修正 Honeypot 拼字；p.96 移除備份評估描述的重複字，保留可容忍損失時間與資料量兩項。",
+          "selfCheck": "用自己的話說明為什麼贖金付款不是正式的復原策略。"
+        },
+        {
+          "title": "技術概論勘誤：術語、備份與日誌",
+          "pages": "2",
+          "summary": "技術指引 p.31 修正 Windows Kerberos 拼字；p.43 更正 CSRF 的中文為跨站請求偽造，p.44 修正題幹用詞；p.69 正名 Differential Backup，p.71 將文字改成定期驗證備份還原，p.78 補足日誌時鐘同步與證據的意義。",
+          "selfCheck": "說明為什麼成功產生備份檔與成功還原是兩個不同驗收條件。"
+        },
+        {
+          "title": "技術概論勘誤：行動與無線名詞",
+          "pages": "3",
+          "summary": "技術指引 p.102 修正 ISO/IEC 拼法；p.110 將無線存取點術語改為 Rogue AP；p.111 刪除重複用字，正名為金鑰淪陷攻擊。這些是勘誤定位，並非另立考綱。",
+          "selfCheck": "不翻書解釋為何掃到相似的無線網路名稱仍要驗證來源。"
+        }
+      ]
+    }
+  ]
+}

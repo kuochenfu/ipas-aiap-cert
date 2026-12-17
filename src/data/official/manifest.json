@@ -1,0 +1,257 @@
+[
+  {
+    "id": "d01",
+    "title": "3DP 初級｜學習指引：3D 列印概論",
+    "kind": "guide",
+    "scope": [
+      "3dp-l11"
+    ],
+    "source": "學習指引_科目1_3D列印概論.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/811c18f088184802bd71dc2da6831aa4/%E7%A7%91%E7%9B%AE1_3D%E5%88%97%E5%8D%B0%E6%A6%82%E8%AB%96_20261113133144.pdf",
+    "pages": 92,
+    "sha256": "68a6e343078c854a6ddc3206ec0c550d3cdf867e27298b5ce81e384cac7ad364",
+    "expected": 0,
+    "minutes": 0
+  },
+  {
+    "id": "d02",
+    "title": "3DP 初級｜學習指引：製程與材料概論",
+    "kind": "guide",
+    "scope": [
+      "3dp-l12"
+    ],
+    "source": "學習指引_科目2_3D列印製程與材料概論.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/811c18f088184802bd71dc2da6831aa4/%E7%A7%91%E7%9B%AE2_3D%E5%88%97%E5%8D%B0%E8%A3%BD%E7%A8%8B%E8%88%87%E6%9D%90%E6%96%99%E6%A6%82%E8%AB%96_20261113133435.pdf",
+    "pages": 167,
+    "sha256": "cd733927c0f155e5dc44f23565e6b39e498da853b18c9d763bdc8612be9d080b",
+    "expected": 0,
+    "minutes": 0
+  },
+  {
+    "id": "d03",
+    "title": "3DP 初級 115-1｜3D 列印概論",
+    "kind": "exam",
+    "scope": [
+      "3dp-l11"
+    ],
+    "source": "115年第一次初級3D列印積層製造工程師_第一科_3D列印概論.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/811c18f088184802bd71dc2da6831aa4/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9A3D%E5%88%97%E5%8D%B0%E7%A9%8D%E5%B1%A4%E8%A3%BD%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_3D%E5%88%97%E5%8D%B0%E6%A6%82%E8%AB%96_20260615163054.pdf",
+    "pages": 9,
+    "sha256": "11f0d722f56b0d68c5a5879566ba54b2b464e208567a0fe8be84b99b476db1ba",
+    "expected": 50,
+    "minutes": 75
+  },
+  {
+    "id": "d04",
+    "title": "3DP 初級 115-1｜製程與材料概論",
+    "kind": "exam",
+    "scope": [
+      "3dp-l12"
+    ],
+    "source": "115年第一次初級3D列印積層製造工程師_第二科_3D製程與材料概論.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/811c18f088184802bd71dc2da6831aa4/115%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%9D%E7%B4%9A3D%E5%88%97%E5%8D%B0%E7%A9%8D%E5%B1%A4%E8%A3%BD%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_3D%E8%A3%BD%E7%A8%8B%E8%88%87%E6%9D%90%E6%96%99%E6%A6%82%E8%AB%96_20260615163153.pdf",
+    "pages": 12,
+    "sha256": "0ed149e41d284b41976a3d4d7a0587a655bb25fa102fc7ba69523caf532556a2",
+    "expected": 50,
+    "minutes": 75
+  },
+  {
+    "id": "d05",
+    "title": "3DP 初級 115-2｜3D 列印概論",
+    "kind": "exam",
+    "scope": [
+      "3dp-l11"
+    ],
+    "source": "115年第二次初級3D列印積層製造工程師_第一科_3D列印概論.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/811c18f088184802bd71dc2da6831aa4/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%88%9D%E7%B4%9A3D%E5%88%97%E5%8D%B0%E7%A9%8D%E5%B1%A4%E8%A3%BD%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%B8%AB_%E7%AC%AC%E4%B8%80%E7%A7%91_3D%E5%88%97%E5%8D%B0%E6%A6%82%E8%AB%96_20261202113031.pdf",
+    "pages": 11,
+    "sha256": "41697b45d22e0d6bae07385492157e7499e0a0a6c8c4538e2411dccf966d6868",
+    "expected": 50,
+    "minutes": 75
+  },
+  {
+    "id": "d06",
+    "title": "3DP 初級 115-2｜製程與材料概論",
+    "kind": "exam",
+    "scope": [
+      "3dp-l12"
+    ],
+    "source": "115年第二次初級3D列印積層製造工程師_第二科_3D製程與材料概論.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/811c18f088184802bd71dc2da6831aa4/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%88%9D%E7%B4%9A3D%E5%88%97%E5%8D%B0%E7%A9%8D%E5%B1%A4%E8%A3%BD%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%B8%AB_%E7%AC%AC%E4%BA%8C%E7%A7%91_3D%E8%A3%BD%E7%A8%8B%E8%88%87%E6%9D%90%E6%96%99%E6%A6%82%E8%AB%96_20261202113049.pdf",
+    "pages": 13,
+    "sha256": "71051a6cb55bcd1376a521f97d20658dfd37d6fef014ea70c52573545ee0257e",
+    "expected": 50,
+    "minutes": 75
+  },
+  {
+    "id": "d07",
+    "title": "3DP 初、中級｜115 年度能力鑑定簡章",
+    "kind": "rules",
+    "scope": [
+      "3dp-l11",
+      "3dp-l12",
+      "3dp-l21",
+      "3dp-l22",
+      "3dp-l23"
+    ],
+    "source": "115年度能力鑑定簡章（初級與中級）.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification/3DP/115%E5%B9%B4%E5%BA%A63D%E5%88%97%E5%8D%B0%E7%A9%8D%E5%B1%A4%E8%A3%BD%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_0508_20260508182625.pdf",
+    "pages": 23,
+    "sha256": "5205fd90987e0f454b62cea30d06be22e26de83486f4c0b3b44c33614a2cf3b1",
+    "expected": 0,
+    "minutes": 0
+  },
+  {
+    "id": "d08",
+    "title": "資安初級｜學習指引：資訊安全管理概論",
+    "kind": "guide",
+    "scope": [
+      "ise-i11"
+    ],
+    "source": "學習指引_科目1_資訊安全管理概論.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/f7ae889e26b0417fb041f79e2b21cc13/%E7%AC%AC%E4%B8%80%E7%A7%91%EF%BC%9A%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E6%A6%82%E8%AB%96-%E5%AD%B8%E7%BF%92%E6%8C%87%E5%BC%95%2820260420%E6%9B%B4%29_20260420165909.pdf",
+    "pages": 99,
+    "sha256": "325613d6be1631a86a29fe0ac67f07808249d4adb31d9da4e0c5663950a06fb1",
+    "expected": 0,
+    "minutes": 0
+  },
+  {
+    "id": "d09",
+    "title": "資安初級｜學習指引：資訊安全技術概論",
+    "kind": "guide",
+    "scope": [
+      "ise-i12"
+    ],
+    "source": "學習指引_科目2_資訊安全技術概論.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/f7ae889e26b0417fb041f79e2b21cc13/%E7%AC%AC%E4%BA%8C%E7%A7%91%EF%BC%9A%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E6%8A%80%E8%A1%93%E6%A6%82%E8%AB%96-%E5%AD%B8%E7%BF%92%E6%8C%87%E5%BC%95%2820260420%E6%9B%B4%29_20260420165916.pdf",
+    "pages": 113,
+    "sha256": "ba5d4971a80c5e266496de9269ad7debd1b2be1d26557f51b76c4bc4323ff421",
+    "expected": 0,
+    "minutes": 0
+  },
+  {
+    "id": "d10",
+    "title": "資安初級 115-2｜資訊安全管理概論",
+    "kind": "exam",
+    "scope": [
+      "ise-i11"
+    ],
+    "source": "115-2公告試題_資訊安全管理概論 (115.11.27).pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/f7ae889e26b0417fb041f79e2b21cc13/115-2%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_I11-5201%20%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E6%A6%82%E8%AB%96_20261127100722.pdf",
+    "pages": 12,
+    "sha256": "db14cd51e926ab9c88f9a7e979b040e625dccc9d3b9b15cbb0ae54725becd169",
+    "expected": 50,
+    "minutes": 75
+  },
+  {
+    "id": "d11",
+    "title": "資安初級 115-2｜資訊安全技術概論",
+    "kind": "exam",
+    "scope": [
+      "ise-i12"
+    ],
+    "source": "115-2公告試題_資訊安全技術概論 (115.11.27).pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/f7ae889e26b0417fb041f79e2b21cc13/115-2%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_I12-5201%20%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E6%8A%80%E8%A1%93%E6%A6%82%E8%AB%96_20261127100800.pdf",
+    "pages": 13,
+    "sha256": "0d59f1f7e1f056cfc92d05e877a999826cea3ad0bb70b0a01b015bcec2a0e0fb",
+    "expected": 50,
+    "minutes": 75
+  },
+  {
+    "id": "d12",
+    "title": "資安中級 115-2｜資訊安全規劃實務",
+    "kind": "exam",
+    "scope": [
+      "ise-i21"
+    ],
+    "source": "115-2公告試題_資訊安全規劃實務(115.09.04).pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/f7ae889e26b0417fb041f79e2b21cc13/115-2%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_I21-5101%20%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E8%A6%8F%E5%8A%83%E5%AF%A6%E5%8B%99_20260904145219.pdf",
+    "pages": 20,
+    "sha256": "1761a5f6052f96e0c7b85eec4105460b72dbd8c6466978d9e8b8dcab63f615aa",
+    "expected": 40,
+    "minutes": 90
+  },
+  {
+    "id": "d13",
+    "title": "資安中級 115-2｜資訊安全防護實務",
+    "kind": "exam",
+    "scope": [
+      "ise-i22"
+    ],
+    "source": "115-2公告試題_資訊安全防護實務(115.09.04).pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_resource/f7ae889e26b0417fb041f79e2b21cc13/115-2%E5%85%AC%E5%91%8A%E8%A9%A6%E9%A1%8C_I22-5101%20%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E9%98%B2%E8%AD%B7%E5%AF%A6%E5%8B%99_20260904145255.pdf",
+    "pages": 22,
+    "sha256": "95597f91d1a5e82a04f6be29b48f5c3453a7e02d0fb23ca055d323cb780c584e",
+    "expected": 40,
+    "minutes": 90
+  },
+  {
+    "id": "d14",
+    "title": "資安初、中級｜115 年度能力鑑定簡章",
+    "kind": "rules",
+    "scope": [
+      "ise-i11",
+      "ise-i12",
+      "ise-i21",
+      "ise-i22"
+    ],
+    "source": "115年度能力鑑定簡章（初級與中級）.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150410_20260410115218.pdf",
+    "pages": 27,
+    "sha256": "5afdb0657074cf63a05c31fd33c41781aed9f906118852d871cdfb280122498d",
+    "expected": 0,
+    "minutes": 0
+  },
+  {
+    "id": "d15",
+    "title": "資安初級｜學習指引勘誤表",
+    "kind": "errata",
+    "scope": [
+      "ise-i11",
+      "ise-i12"
+    ],
+    "source": "初級學習指引勘誤表.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_news/afc48fda1f2e4436b8f5eec09d177afa/%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB-%E5%88%9D%E7%B4%9A%E5%AD%B8%E7%BF%92%E6%8C%87%E5%BC%95%E5%8B%98%E8%AA%A4%E8%A1%A8_20260420170028.pdf",
+    "pages": 3,
+    "sha256": "f62f05659cb6592e6367ea6a626bea5953f3d6833ab2aed90d04b6346828692b",
+    "expected": 0,
+    "minutes": 0
+  },
+  {
+    "id": "d16",
+    "title": "3DP 初、中級｜團體術科實作申請說明",
+    "kind": "rules",
+    "scope": [
+      "3dp-l11",
+      "3dp-l12",
+      "3dp-l21",
+      "3dp-l22",
+      "3dp-l23"
+    ],
+    "source": "115年度團體實作考試申請說明.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/certification_news/f6ae82a9bda74911a18551df231594ad/115%E5%B9%B4%E5%BA%A6%20iPAS%203D%E5%88%97%E5%8D%B0%E7%A9%8D%E5%B1%A4%E8%A3%BD%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E5%9C%98%E9%AB%94%E5%AF%A6%E4%BD%9C%E8%80%83%E8%A9%A6%E7%94%B3%E8%AB%8B%E8%AA%AA%E6%98%8E_20260324104358.pdf",
+    "pages": 2,
+    "sha256": "7a8daf93b0047dc366f5c1f93ef73ee43c94ddea96cbe65808f7148702c00d80",
+    "expected": 0,
+    "minutes": 0
+  },
+  {
+    "id": "d17",
+    "title": "iPAS 共用｜電腦測驗操作說明",
+    "kind": "rules",
+    "scope": [
+      "3dp-l11",
+      "3dp-l12",
+      "ise-i11",
+      "ise-i12",
+      "ise-i21",
+      "ise-i22"
+    ],
+    "source": "115年度電腦測驗操作說明.pdf",
+    "url": "https://www.ipas.org.tw/api/proxy/uploads/news/d15fa06c46a340d6ac748afb3f45bd4c/%E9%9B%BB%E8%85%A6%E6%B8%AC%E9%A9%97%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E_iPAS%E7%B6%93%E6%BF%9F%E9%83%A8%E7%94%A2%E6%A5%AD%E4%BA%BA%E6%89%8D%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A_%E5%85%AC%E5%91%8A%E7%89%88%28115%29_20260306154409.pdf",
+    "pages": 14,
+    "sha256": "1e7740f4840b27ca8d2da36d6add67cd8100ec6244b3d5690d638db4fd8615cb",
+    "expected": 0,
+    "minutes": 0
+  }
+]

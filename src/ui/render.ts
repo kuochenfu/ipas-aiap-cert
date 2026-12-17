@@ -344,6 +344,10 @@ export const renderHome = (): string => `
         </button>
       `).join("")}
     </div>
+    <button class="study-entry" data-nav="official">
+      <span class="study-entry-title">官方資料與考前準備</span>
+      <span class="study-entry-sub">17 份導讀、官方原卷作答卡及考場自我檢查</span>
+    </button>
     <button class="study-entry" data-nav="study">
       <span class="study-entry-title">學習主題</span>
       <span class="study-entry-sub">各科重點筆記、考前速記與延伸閱讀</span>
@@ -435,6 +439,7 @@ export const renderModePicker = ({
     ${subjectId && expansionSources[subjectId] ? `
       <section aria-label="iPAS 官方資料">
         <p><strong>iPAS 官方資料（由官網開啟）</strong></p>
+        <button class="back" data-official-scope="${escapeHtml(subjectId)}">本科導讀、原卷作答與考前準備</button>
         <ul>${expansionSources[subjectId].map(({ title, url }) =>
           `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a></li>`).join("")}</ul>
       </section>` : ""}

@@ -1,3 +1,6 @@
+import { getOfficialDoc } from "./data/official";
+import { renderOfficialDesk, renderOfficialDoc } from "./ui/official";
+import { emptyOfficialRun, officialRemaining, readOfficialRun, toggleOfficialAnswer, writeOfficialRun } from "./state/officialPractice";
 import { studyVisualText } from "./domain/studyVisuals";
 import "./styles.css";
 import "./readerLayout.css";
@@ -34,7 +37,7 @@ import type { CodeSheet } from "./data/codeSheet.types";
 import type { AbbrEntry, DrillCounts } from "./ui/render";
 import { hasResumableProgress, resumePoint, splitForSpeech, type SpeechProgress } from "./ui/speechChunks";
 
-type View = "home" | "cert" | "level" | "mode" | "paper" | "play" | "result" | "review" | "study" | "topics";
+type View = "home" | "cert" | "level" | "mode" | "paper" | "play" | "result" | "review" | "study" | "topics" | "official-list" | "official-doc";
 type Mode = "exam" | "drill";
 type Bank = "main" | "practice";
 // 模式選單的點擊 token：practice 實際上是 mode=drill + bank=practice。
@@ -45,6 +48,10 @@ type Session = {
   cert: Cert;
   level: Level;
   subjectId: string;
+  officialScope?: string;
+  officialId?: string;
+  officialReviewOnly?: boolean;
+  officialReturn?: "home" | "mode";
   mode: Mode;
   bank: Bank;               // drill 的題庫來源：原題庫或新題庫
   /** 刷題限定在某個評鑑節點（從學習主題頁的「練這個節點」進來時設定）。 */
@@ -79,6 +86,7 @@ type PracticeModule = typeof import("./data/practice");
 const app = document.querySelector<HTMLDivElement>("#app")!;
 let session: Session = blankSession();
 let timerId: number | null = null;
+let officialTimer: number | null = null;
 type StudyContent = {
   notes: StudyNotesBySubject;
   overviews: Partial<Record<Cert, StudyNoteSection[]>>;
@@ -895,7 +903,7 @@ function focusViewOnChange() {
 // 刷題每作答一次就重繪一次，鍵盤使用者因此每答一題就失去位置。
 const focusKeyOf = (el: Element | null): string | null => {
   if (!(el instanceof HTMLElement)) return null;
-  for (const attr of ["data-choice", "data-nav", "data-filter", "data-subject", "data-mode", "data-paper"]) {
+  for (const attr of ["data-choice", "data-nav", "data-filter", "data-subject", "data-mode", "data-paper", "data-official-doc", "data-official-choice"]) {
     const value = el.getAttribute(attr);
     if (value !== null) {
       const qid = el.getAttribute("data-qid");
@@ -919,7 +927,27 @@ function render() {
 }
 
 function renderView() {
+  if (officialTimer !== null) { window.clearInterval(officialTimer); officialTimer = null; }
   if (session.view !== "study") stopTts();
+  if (session.view === "official-list") {
+    stopTimer(); app.innerHTML = renderOfficialDesk(session.officialScope, readOfficialRun); return;
+  }
+  if (session.view === "official-doc") {
+    stopTimer();
+    const doc = getOfficialDoc(session.officialId);
+    if (!doc) { session.view = "official-list"; renderView(); return; }
+    const run = readOfficialRun(doc);
+    app.innerHTML = renderOfficialDoc(doc, run, !!session.officialReviewOnly);
+    if (!run.submitted && run.deadline !== null) {
+      officialTimer = window.setInterval(() => {
+        const current = readOfficialRun(doc);
+        if (current.submitted) { writeOfficialRun(doc, current); closeConfirm(); render(); return; }
+        const target = app.querySelector("#official-time");
+        if (target && current.deadline !== null) target.textContent = officialRemaining(current.deadline);
+      }, 500);
+    }
+    return;
+  }
   if (session.view === "home") { stopTimer(); app.innerHTML = renderHome(); return; }
   if (session.view === "study") {
     stopTimer();
@@ -1317,9 +1345,85 @@ document.addEventListener("click", (event) => {
   }
 });
 
+function showOfficialDesk(origin: "home" | "mode", scope?: string) {
+  session.officialReturn = origin;
+  session.officialScope = scope;
+  session.officialId = undefined;
+  session.officialReviewOnly = false;
+  session.view = "official-list";
+  render();
+}
+
+async function officialAction(action: string) {
+  const doc = getOfficialDoc(session.officialId);
+  if (!doc?.paper || session.view !== "official-doc") return;
+  let run = readOfficialRun(doc);
+  if (action === "official-filter" && run.submitted) {
+    session.officialReviewOnly = !session.officialReviewOnly; render(); return;
+  }
+  if (action === "official-start" && !run.submitted && run.deadline === null && doc.minutes) {
+    run.deadline = Date.now() + doc.minutes * 60_000;
+  } else if (action === "official-submit" || action === "official-reset") {
+    if ((action === "official-submit") === run.submitted) return;
+    const reset = action === "official-reset";
+    const choice = await askConfirm({
+      title: reset ? "確定重做這一卷？" : "確定交卷？",
+      body: reset ? "只清除此份官方原卷在此裝置的答案與計時，不影響其他科目。"
+        : "交卷後會顯示逐題答案與對錯，不能再修改本次作答。",
+      actions: [{ label: "取消", value: "", tone: "plain" }, { label: reset ? "重做" : "交卷", value: "go", tone: "primary" }],
+    });
+    if (choice !== "go" || session.view !== "official-doc" || session.officialId !== doc.id) return;
+    run = reset ? emptyOfficialRun() : { ...readOfficialRun(doc), submitted: true };
+    session.officialReviewOnly = false;
+  } else return;
+
+  const saved = writeOfficialRun(doc, run);
+  render();
+  if (!saved) {
+    const el = app.querySelector("#official-save-status");
+    if (el) el.textContent = "瀏覽器未允許儲存，未變更答案或計時。";
+  }
+}
+
 app.addEventListener("click", (event) => {
-  const target = (event.target as HTMLElement).closest("[data-cert],[data-level],[data-subject],[data-mode],[data-paper],[data-choice],[data-confidence],[data-filter],[data-nav],[data-tts-section],[data-tts-rate],[data-study-jump],[data-study-action],[data-study-open],[data-study-cert],[data-topic-drill],[data-study-read],[data-exam-jump]");
+  const target = (event.target as HTMLElement).closest("[data-official-doc],[data-official-choice],[data-official-scope],[data-cert],[data-level],[data-subject],[data-mode],[data-paper],[data-choice],[data-confidence],[data-filter],[data-nav],[data-tts-section],[data-tts-rate],[data-study-jump],[data-study-action],[data-study-open],[data-study-cert],[data-topic-drill],[data-study-read],[data-exam-jump]");
   if (!(target instanceof HTMLElement)) return;
+
+  const officialScope = target.dataset.officialScope;
+  if (officialScope && session.view === "mode" && officialScope === session.subjectId) {
+    showOfficialDesk("mode", officialScope); return;
+  }
+  const officialId = target.dataset.officialDoc;
+  if (officialId && session.view === "official-list" && getOfficialDoc(officialId)) {
+    session.officialId = officialId;
+    session.officialReviewOnly = false;
+    session.view = "official-doc";
+    render();
+    return;
+  }
+  const officialChoice = target.dataset.officialChoice;
+  if (officialChoice && session.view === "official-doc") {
+    const doc = getOfficialDoc(session.officialId);
+    if (!doc?.paper) return;
+    const [index, letter] = officialChoice.split(":");
+    const q = doc.paper.entries.find((item) => item.number === Number(index));
+    const run = readOfficialRun(doc);
+    if (!q || !letter || run.submitted) return;
+    const value = toggleOfficialAnswer(q, run.answers[q.number] ?? "", letter);
+    if (value) run.answers[q.number] = value; else delete run.answers[q.number];
+    const status = app.querySelector("#official-save-status");
+    if (!writeOfficialRun(doc, run)) {
+      if (status) status.textContent = "瀏覽器未允許儲存，這次選擇未保存。";
+      return;
+    }
+    if (status) status.textContent = "";
+    target.closest(".official-options")?.querySelectorAll<HTMLElement>("[data-official-choice]").forEach((button) => {
+      button.setAttribute("aria-pressed", String(value.includes(button.dataset.officialChoice!.split(":")[1])));
+    });
+    const count = app.querySelector("#official-count");
+    if (count) count.textContent = `已作答 ${Object.keys(run.answers).length}／${doc.paper.entries.length}`;
+    return;
+  }
 
   if (target.hasAttribute("data-tts-section") && target instanceof HTMLButtonElement) {
     readStudySection(target);
@@ -1411,6 +1515,11 @@ app.addEventListener("click", (event) => {
 
   const nav = target.getAttribute("data-nav");
   if (!nav) return;
+  if (nav === "official") { showOfficialDesk("home"); return; }
+  if (nav === "official-all" && session.view === "official-list") { session.officialScope = undefined; render(); return; }
+  if (nav === "official-exit" && session.view === "official-list") { session.view = session.officialReturn ?? "home"; render(); return; }
+  if (nav === "official-list" && session.view === "official-doc") { session.view = "official-list"; render(); return; }
+  if (nav.startsWith("official-")) { void officialAction(nav); return; }
   if (nav === "home") { session = blankSession(); render(); return; }
   if (nav === "study") {
     if (session.view === "study" && session.studyPage) { closeStudyPage(); return; }

@@ -12,6 +12,12 @@ export const expansionIds = new Set(entries.map(({ id }) => id));
 
 const choiceIds: ChoiceId[] = ["A", "B", "C", "D"];
 const codeAt = (s: ExpansionSubject, i: number) => `${s.id.toUpperCase()}.${String(i + 1).padStart(2, "0")}`;
+/** Maps a source topic ID (e.g. L25103) to the stable rendered reader code. */
+export const expansionTopicCode = (subjectId: string, topicId: string): string | undefined => {
+  const entry = entries.find((s) => s.id === subjectId);
+  const index = entry?.topics.findIndex(({ id }) => id === topicId) ?? -1;
+  return entry && index >= 0 ? codeAt(entry, index) : undefined;
+};
 const linksFor = (s: ExpansionSubject): ReadingLink[] =>
   s.official.map(({ label, url }) => ({ title: label, url }));
 

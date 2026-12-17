@@ -1,4 +1,6 @@
 import { escapeHtml } from "./escape";
+import { getExtendedReading, type ExtendedReading } from "../data/extendedReading";
+import { renderExtendedReading } from "./extendedReading";
 import { renderStudyVisual } from "./studyVisual";
 import { renderLectureItems } from "./lecture";
 import { countStudyVisuals } from "../domain/studyVisuals";
@@ -1037,10 +1039,12 @@ const renderStudyNodeRow = (
   practice: NodePractice | undefined,
 ): string => {
   const sections = entry.topic.notes?.length ?? 0;
+  const caseCount = getExtendedReading(entry.subject.id, entry.topic.code).length;
   const meta = [
     sections > 0 ? `${sections} 節筆記` : "尚無筆記",
     ...(countStudyVisuals(entry.topic.notes) ? [`${countStudyVisuals(entry.topic.notes)} 張圖解`] : []),
     questionCount > 0 ? `${questionCount} 題` : "尚無題目",
+    ...(caseCount ? [`${caseCount} 則延伸閱讀`] : []),
   ].join("・") + renderPracticeMeta(practice);
   return `
     <li data-node="${escapeHtml(entry.topic.code)}">
@@ -1215,10 +1219,12 @@ const sectionChipLabel = (heading: string): string => {
 
 const renderReaderSections = (
   sections: StudyNoteSection[], links: ReadingLink[] = [], source: "guide" | "notes" = "notes",
+  cases: readonly ExtendedReading[] = [],
 ): string => {
   const groups = groupReaderSections(sections, source);
   const showCram = sections.some((section) => ["formula", "confuse"].includes(noteSectionKey(section.heading)));
-  const sectionCount = sections.length + (links.length ? 1 : 0);
+  const hasResources = links.length > 0 || cases.length > 0;
+  const sectionCount = sections.length + (hasResources ? 1 : 0);
   const chips = groups.map((group) => `
     <div class="reader-toc-group is-${group.kind}">
       <p class="reader-toc-label">${escapeHtml(group.title)}<span>${group.sections.length}</span></p>
@@ -1237,12 +1243,12 @@ const renderReaderSections = (
       <p class="reader-toc-heading">本頁目錄<span>${sectionCount} 個段落</span></p>
       <label class="reader-toc-mobile">跳至段落
         <select class="reader-section-picker" data-reader-section aria-label="跳至本頁段落">
-          ${options}${links.length ? `<optgroup label="延伸閱讀"><option value="sec-links" data-note-section="resource">延伸閱讀</option></optgroup>` : ""}
+          ${options}${hasResources ? `<optgroup label="延伸閱讀"><option value="sec-links" data-note-section="resource">延伸閱讀</option></optgroup>` : ""}
         </select>
       </label>
-      <div class="reader-toc-track">${chips}${links.length ? `
+      <div class="reader-toc-track">${chips}${hasResources ? `
         <div class="reader-toc-group is-resources"><p class="reader-toc-label">延伸閱讀</p><div class="reader-toc-list">
-          <button class="reader-toc-chip" data-study-jump="sec-links" data-note-section="resource">外部資源</button>
+          <button class="reader-toc-chip" data-study-jump="sec-links" data-note-section="resource">${cases.length ? "案例導讀" : "外部資源"}</button>
         </div></div>` : ""}</div>
       ${showCram ? `<button class="reader-cram" data-study-action="cram" aria-pressed="false">只看公式與易混淆</button>` : ""}
     </nav>
@@ -1260,11 +1266,12 @@ const renderReaderSections = (
       `).join("")}
     </div>
   `).join("");
-  const linkSection = links.length ? `
+  const linkSection = hasResources ? `
     <div class="reader-content-group is-resources">
       <section class="reader-section reader-links" id="sec-links" data-note-section="resource">
         <h2 class="study-note-title">延伸閱讀</h2>
-        <ul class="study-links">${links.map(renderReadingLink).join("")}</ul>
+        ${cases.length ? `<p>2026 年技術、案例與規範導讀，來源查核至 2026-12-17。後續觀察是學習推論，非 iPAS 官方講義或試題。</p>${renderExtendedReading(cases)}` : ""}
+        ${links.length ? `<ul class="study-links">${links.map(renderReadingLink).join("")}</ul>` : ""}
       </section>
     </div>
   ` : "";
@@ -1346,7 +1353,8 @@ const renderNodeReader = (
           ${sections.length ? `<details class="reader-settings"><summary>朗讀設定</summary>${renderTtsRate()}</details>` : ""}
         </div>
       </header>
-      ${renderReaderSections(sections, topic.links, subject.cert === "aiap" ? "guide" : "notes")}
+      ${renderReaderSections(sections, topic.links, subject.cert === "aiap" ? "guide" : "notes",
+        getExtendedReading(subject.id, topic.code))}
       ${sections.length ? "" : `<p class="reader-empty">這一節還沒有整理筆記，先看上面的評鑑範圍與延伸閱讀。</p>`}
       <section class="reader-end" aria-label="讀完這一節">
         <div class="reader-end-actions">

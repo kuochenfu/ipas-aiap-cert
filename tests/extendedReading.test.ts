@@ -61,3 +61,13 @@ it("由既有學習主題開進 3D 與資訊安全，保留來源和答案收合
     click('[data-nav="study"]');
   }
 }, 30_000);
+
+it("AI 資安導讀涵蓋四個資安科目，不出現在 3D 列印課程", () => {
+  const aiIds = ["astra-multimodal-boundary", "multimodal-content-vs-authority", "ot-sensor-integrity", "easa-sensor-degrade", "multimodal-action-gate"];
+  const cards = extendedReading2026.filter(({ id }) => aiIds.includes(id));
+  expect(cards.map(({ id }) => id).sort()).toEqual([...aiIds].sort());
+  const subjects = new Set(cards.flatMap(({ subjects }) => subjects.map((entry) => entry.split(":")[0])));
+  expect(subjects).toEqual(new Set(["ise-i11", "ise-i12", "ise-i21", "ise-i22"]));
+  expect(cards.find(({ id }) => id === "ot-sensor-integrity")?.answer).toContain("UNKNOWN");
+  expect(cards.find(({ id }) => id === "astra-multimodal-boundary")?.limits).toContain("不能把結果當成實體相機");
+});

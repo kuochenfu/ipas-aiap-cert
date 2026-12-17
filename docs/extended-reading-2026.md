@@ -170,3 +170,65 @@ NIST IR 8546 第二版公開草案為半導體製造提供自願、風險導向�
 
 - [歐盟執委會｜CRA 通報義務與已啟用平台](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting)：Article 14、Single Reporting Platform、stewards 日期
 
+
+## AI 資安補充：影音、感測與工具授權
+
+查核至 2026-12-17。模型系統卡、現場風險、安全指引，以及教學用產線情境分開呈現。案例不提供攻擊步驟，防禦驗收只需合成或授權的正常紀錄。
+
+### GPT‑6.3 Astra：能理解畫面與聲音，不代表輸入可信
+
+**2026-12-11｜模型已發布｜供應商評測**
+
+OpenAI 公告 Astra 可原生理解聲音及影片的時間關係，不只讀逐字稿或單張截圖。系統卡把音訊／影片的回覆政策安全，與間接提示注入的韌性分開評測。後者在保留的基準測試抵擋 99.66% 的個別攻擊，在模型生成環境為 82.41%；這是不同測試條件下的結果。
+
+適用限制：系統卡的間接注入場景涵蓋程式、網路搜尋和連接工具，不能把結果當成實體相機、麥克風或感測器的攻擊成功率。已核對的資料未證明 Astra 遭特定實體感測器攻擊，也沒有證明任何實體部署安全。 API 文件描述的是分析影音檔：影片不同段落可用不同取樣率，不能假設每一格都被看過，也不是即時串流或硬體證明。
+
+- [OpenAI｜GPT‑6.3 Astra 發布說明](https://openai.com/index/introducing-gpt-6-3-astra/)：Visual and audio intelligence
+- [OpenAI｜Astra 系統卡：間接提示注入](https://deploymentsafety.openai.com/gpt-6-3-astra/robustness-to-indirect-prompt-injection)：§3.3.1；保留基準與模型生成環境
+- [OpenAI｜Astra 系統卡：影片回覆安全](https://deploymentsafety.openai.com/gpt-6-3-astra/video-safety)：Video Safety；評的是測試案例的回覆，不是物理防入侵
+- [OpenAI API｜影音檔處理的取樣邊界](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra)：Video understanding；不同片段可用不同取樣率
+
+### 影像、聲音與文件：分清提示注入、冒用與資料來源
+
+**2026-11-09｜官方分類草案｜防禦示例**
+
+間接提示注入是把外部內容錯當有權下令；視聽冒用是誤把影像或聲音當成某個人的身分；感測資料完整性則是判斷訊號是否來自該裝置、該次量測。三者可能一起出現，但不是同一件事。NIST 2026 年初稿把 Agent 型系統的威脅與緩解納入分類。
+
+適用限制：聲音像本人不等於完成驗證；內容憑證如 C2PA 可支持檔案與簽署來源的檢核，不能證明眼前場景真實、錄音新鮮或說話者有權，也不能取代風險判斷。NIST 文件是初稿。
+
+- [NIST｜2026 對抗式機器學習分類初稿](https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd)：摘要與 §4 Agent 型系統分類；2026-11-09 公開草案
+- [C2PA｜內容來源與真實性的區別](https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html)：§7.2.2：來源資訊本身不能證明內容正確
+
+### 感測器完整性：新不新、是不是同一件、能否交叉核對
+
+**2026-09-21｜OT 官方指引草案｜防禦示例**
+
+鏡頭遮擋、麥克風飽和、感測器校正漂移，會造成前端量測失真；過期、重複、錯工站或非同次量測的資料，則可能在傳輸或彙整層失去可用性。這些是防禦者該辨識的風險狀態，不代表已確認有入侵。NIST OT 2026 年草案強調把資安與設備可靠性、安全一併管理。
+
+適用限制：通道加密與資料簽章只處理通訊或簽署範圍，不能修正感測器輸入在送出前已失真。時間戳單獨也不能排除錯件。遇到失配、過期、來源不明或證據缺漏，先標 UNKNOWN 並停自動放行，不把故障或校正問題直接稱作攻擊。
+
+- [NIST｜OT 安全指南 Rev. 4 草案](https://csrc.nist.gov/pubs/sp/800/82/r4/ipd)：Abstract、資產管理、網路監測、安全架構；2026-09-21 初稿
+- [NIST｜OT 安全指南 Rev. 3 正式版](https://csrc.nist.gov/pubs/sp/800/82/r3/final)：正式版，作為 OT 安全與可靠性背景；非 2026 發布
+- [ISO/TS 8000‑230:2026｜感測資料品質](https://www.iso.org/standard/89681.html)：公開 Scope；2026-05 資料清理指引，不驗證物理真實或提供偵測演算法
+
+### 航空 GNSS 事件：收不到訊號，和收到錯訊號，是兩類風險
+
+**2026-07-22｜航空安全通告｜非 Astra 案例**
+
+EASA 2026 年 7 月更新安全通告，針對實際出現的衛星導航中斷與異常區分兩類風險：干擾可能造成服務不可用，誤導則可能讓系統輸出看似有效但錯誤的位置或時間。
+
+適用限制：這是真實航空環境的安全通告，不是 Astra 被入侵或某種工業感測器已被破解的證據。航空處置要依法定與營運程序；這裡只借用辨別故障型態與獨立來源的概念。
+
+- [EASA｜GNSS 中斷與異常的現場觀察](https://www.easa.europa.eu/en/domains/air-operations/global-navigation-satellite-system-outages-and-alterations)：Overview、Effects and symptoms；實際觀察與風險類型
+- [EASA｜SIB 2022-02R4 修正公告](https://ad.easa.europa.eu/ad/2022-02R4/)：2026-07-03 發布、2026-07-22 勘誤；航空用途
+
+### 實體 AI 的最後一道防線：只讀觀察、獨立授權、能回查
+
+**2026-12-14｜跨國官方指引｜防禦驗收**
+
+2026 年 12 月跨國資安指引說明導入 Agent 需要人員監督、權限控制與事件回應。高影響工具不應由模型判斷「我有權」。把允許的工具、參數、操作者身分與必要核准放在獨立於模型的授權層。
+
+適用限制：桌演能驗證權限與錯誤路徑，不能當作現場通過功能安全或量產認證。真人核准需能看原始證據、理解動作並拒絕；人工核准不應取代必要的硬體安全連鎖。
+
+- [紐西蘭 NCSC｜更新版跨國 Agentic AI 指引](https://www.ncsc.govt.nz/protect-your-organisation/careful-adoption-of-agentic-ai-services-2/)：2026-12-14 聯署發布與適用範圍
+- [加拿大資安中心｜同一聯合指引全文](https://www.cyber.gc.ca/en/guidance/careful-adoption-agentic-ai)：工具存取、最小權限、監督與維運；場景與驗收門檻為延伸設計

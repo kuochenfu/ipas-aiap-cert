@@ -344,5 +344,171 @@
         "locator": "Article 14、Single Reporting Platform、stewards 日期"
       }
     ]
+  },
+  {
+    "id": "astra-multimodal-boundary",
+    "subjects": [
+      "ise-i11:governance",
+      "ise-i12:emerging",
+      "ise-i21:arch",
+      "ise-i22:review"
+    ],
+    "date": "2026-12-11",
+    "status": "模型已發布｜供應商評測",
+    "title": "GPT‑6.3 Astra：能理解畫面與聲音，不代表輸入可信",
+    "summary": "OpenAI 公告 Astra 可原生理解聲音及影片的時間關係，不只讀逐字稿或單張截圖。系統卡把音訊／影片的回覆政策安全，與間接提示注入的韌性分開評測。後者在保留的基準測試抵擋 99.66% 的個別攻擊，在模型生成環境為 82.41%；這是不同測試條件下的結果。",
+    "scenario": "例如產線 QA 助理同時看面板畫面、聽操作員說明、讀儀器紀錄。它可協助解釋觀察，但攝影機畫面、環境對話和外部檔案都只是資料，不是受信任的控制指令。",
+    "limits": "系統卡的間接注入場景涵蓋程式、網路搜尋和連接工具，不能把結果當成實體相機、麥克風或感測器的攻擊成功率。已核對的資料未證明 Astra 遭特定實體感測器攻擊，也沒有證明任何實體部署安全。 API 文件描述的是分析影音檔：影片不同段落可用不同取樣率，不能假設每一格都被看過，也不是即時串流或硬體證明。",
+    "trend": "評估重點會從模型答對率，移到感測器來源、資料時間、授權與工具動作能否端到端驗證。模型版本變更後，要重新跑原有防禦驗收。",
+    "question": "能用 99.66% 對客戶宣稱產線相機攻擊只剩 0.34% 成功嗎？",
+    "answer": "不能。基準資料、威脅模型、硬體與工具權限都不同。把供應商結果當參考，另用自家場景衡量是否出現未授權動作。",
+    "sources": [
+      {
+        "title": "OpenAI｜GPT‑6.3 Astra 發布說明",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "locator": "Visual and audio intelligence"
+      },
+      {
+        "title": "OpenAI｜Astra 系統卡：間接提示注入",
+        "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/robustness-to-indirect-prompt-injection",
+        "locator": "§3.3.1；保留基準與模型生成環境"
+      },
+      {
+        "title": "OpenAI｜Astra 系統卡：影片回覆安全",
+        "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/video-safety",
+        "locator": "Video Safety；評的是測試案例的回覆，不是物理防入侵"
+      },
+      {
+        "title": "OpenAI API｜影音檔處理的取樣邊界",
+        "url": "https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra",
+        "locator": "Video understanding；不同片段可用不同取樣率"
+      }
+    ]
+  },
+  {
+    "id": "multimodal-content-vs-authority",
+    "subjects": [
+      "ise-i11:access",
+      "ise-i12:emerging",
+      "ise-i21:arch",
+      "ise-i22:protect"
+    ],
+    "date": "2026-11-09",
+    "status": "官方分類草案｜防禦示例",
+    "title": "影像、聲音與文件：分清提示注入、冒用與資料來源",
+    "summary": "間接提示注入是把外部內容錯當有權下令；視聽冒用是誤把影像或聲音當成某個人的身分；感測資料完整性則是判斷訊號是否來自該裝置、該次量測。三者可能一起出現，但不是同一件事。NIST 2026 年初稿把 Agent 型系統的威脅與緩解納入分類。",
+    "scenario": "合成桌演：會議錄音中的某段話看似核准變更，或現場畫面出現疑似指令。系統只能摘要並標來源，不能據此發送資料、變更權限或修改設備。要執行時，經獨立操作介面驗證帳號、權限與具體動作。",
+    "limits": "聲音像本人不等於完成驗證；內容憑證如 C2PA 可支持檔案與簽署來源的檢核，不能證明眼前場景真實、錄音新鮮或說話者有權，也不能取代風險判斷。NIST 文件是初稿。",
+    "trend": "模型可辨識更多自然訊號後，可信指令與觀察資料應更明確分流，並在模型外檢查高影響動作。",
+    "question": "沒有剪輯痕跡且內容憑證有效的影片，足夠當成系統變更核准嗎？",
+    "answer": "不足。可驗證檔案來源不等於驗證核准人的權限與當次意圖；由獨立核准流程將人、對象、動作和本次請求綁定。",
+    "sources": [
+      {
+        "title": "NIST｜2026 對抗式機器學習分類初稿",
+        "url": "https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd",
+        "locator": "摘要與 §4 Agent 型系統分類；2026-11-09 公開草案"
+      },
+      {
+        "title": "C2PA｜內容來源與真實性的區別",
+        "url": "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html",
+        "locator": "§7.2.2：來源資訊本身不能證明內容正確"
+      }
+    ]
+  },
+  {
+    "id": "ot-sensor-integrity",
+    "subjects": [
+      "ise-i11:risk",
+      "ise-i12:network",
+      "ise-i12:operations",
+      "ise-i21:risk",
+      "ise-i22:ops",
+      "ise-i22:review"
+    ],
+    "date": "2026-09-21",
+    "status": "OT 官方指引草案｜防禦示例",
+    "title": "感測器完整性：新不新、是不是同一件、能否交叉核對",
+    "summary": "鏡頭遮擋、麥克風飽和、感測器校正漂移，會造成前端量測失真；過期、重複、錯工站或非同次量測的資料，則可能在傳輸或彙整層失去可用性。這些是防禦者該辨識的風險狀態，不代表已確認有入侵。NIST OT 2026 年草案強調把資安與設備可靠性、安全一併管理。",
+    "scenario": "工廠聲音與影像檢測：以裝置身分與驗證過的通道取數，將工單／樣品、站點、測試序號、時間與兩路感測資料綁定；驗證允許時差、缺值與重複。用獨立校正或量具抽查，不讓兩個共用同一上游來源的訊號假裝是獨立證據。",
+    "limits": "通道加密與資料簽章只處理通訊或簽署範圍，不能修正感測器輸入在送出前已失真。時間戳單獨也不能排除錯件。遇到失配、過期、來源不明或證據缺漏，先標 UNKNOWN 並停自動放行，不把故障或校正問題直接稱作攻擊。",
+    "trend": "更有用的產品指標是有效證據覆蓋率、錯放行和誤攔截，而非一味把模型信心門檻調高。",
+    "question": "畫面顯示綠燈，聲音資料卻是上一次測試；而且兩者都來自已認證設備，應判 PASS 嗎？",
+    "answer": "不能，把它交給 UNKNOWN／人工複核。設備身分有效不等於兩份資料屬於同一件和同一次測試；先核對序號、時間與獨立量測。",
+    "sources": [
+      {
+        "title": "NIST｜OT 安全指南 Rev. 4 草案",
+        "url": "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd",
+        "locator": "Abstract、資產管理、網路監測、安全架構；2026-09-21 初稿"
+      },
+      {
+        "title": "NIST｜OT 安全指南 Rev. 3 正式版",
+        "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+        "locator": "正式版，作為 OT 安全與可靠性背景；非 2026 發布"
+      },
+      {
+        "title": "ISO/TS 8000‑230:2026｜感測資料品質",
+        "url": "https://www.iso.org/standard/89681.html",
+        "locator": "公開 Scope；2026-05 資料清理指引，不驗證物理真實或提供偵測演算法"
+      }
+    ]
+  },
+  {
+    "id": "easa-sensor-degrade",
+    "subjects": [
+      "ise-i11:risk",
+      "ise-i12:network",
+      "ise-i22:ops"
+    ],
+    "date": "2026-07-22",
+    "status": "航空安全通告｜非 Astra 案例",
+    "title": "航空 GNSS 事件：收不到訊號，和收到錯訊號，是兩類風險",
+    "summary": "EASA 2026 年 7 月更新安全通告，針對實際出現的衛星導航中斷與異常區分兩類風險：干擾可能造成服務不可用，誤導則可能讓系統輸出看似有效但錯誤的位置或時間。",
+    "scenario": "移植到工廠的防禦概念：若上游測量沒有提供資料，與有資料卻和合格參考量具矛盾，不能使用同一個『正常』判斷。兩種情況都不讓 AI 自動維持上一筆判定。",
+    "limits": "這是真實航空環境的安全通告，不是 Astra 被入侵或某種工業感測器已被破解的證據。航空處置要依法定與營運程序；這裡只借用辨別故障型態與獨立來源的概念。",
+    "trend": "可靠設計需要能指出何時不可用、何時是不可信，以及切換備援時不共用同一個失效來源。",
+    "question": "一個比較系統只會判斷輸入有沒有值，能偵測到最危險的異常嗎？",
+    "answer": "不一定。錯誤資料仍可能格式正確且有值。依場域用獨立來源、合理範圍與時間／身分核對，證據不夠時停用自動決策。",
+    "sources": [
+      {
+        "title": "EASA｜GNSS 中斷與異常的現場觀察",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/global-navigation-satellite-system-outages-and-alterations",
+        "locator": "Overview、Effects and symptoms；實際觀察與風險類型"
+      },
+      {
+        "title": "EASA｜SIB 2022-02R4 修正公告",
+        "url": "https://ad.easa.europa.eu/ad/2022-02R4/",
+        "locator": "2026-07-03 發布、2026-07-22 勘誤；航空用途"
+      }
+    ]
+  },
+  {
+    "id": "multimodal-action-gate",
+    "subjects": [
+      "ise-i11:continuity",
+      "ise-i21:arch",
+      "ise-i22:incident",
+      "ise-i22:review"
+    ],
+    "date": "2026-12-14",
+    "status": "跨國官方指引｜防禦驗收",
+    "title": "實體 AI 的最後一道防線：只讀觀察、獨立授權、能回查",
+    "summary": "2026 年 12 月跨國資安指引說明導入 Agent 需要人員監督、權限控制與事件回應。高影響工具不應由模型判斷「我有權」。把允許的工具、參數、操作者身分與必要核准放在獨立於模型的授權層。",
+    "scenario": "以產線做純防禦驗收：Agent 只能讀取證據、撰寫草稿；放行、設備設定和資料外送權限不授予模型。以合成紀錄確認正常證據、資料缺漏、序號錯配、兩路資料矛盾時，是否保留正確狀態與稽核紀錄；不需要真的攻擊設備。",
+    "limits": "桌演能驗證權限與錯誤路徑，不能當作現場通過功能安全或量產認證。真人核准需能看原始證據、理解動作並拒絕；人工核准不應取代必要的硬體安全連鎖。",
+    "trend": "可用「未授權動作數必須為零」作驗收門檻，再另量測合法任務完成率、UNKNOWN 覆核負荷，以及能否重建事件時間線。",
+    "question": "如果多模態模型對『此件合格』很有信心，是否可以直接把放行權限交給它？",
+    "answer": "不能靠分數取代授權。讓模型提出建議，由獨立規則查驗證據與權限，必要時由合格人員核准；紀錄資料來源、服務版本、決策與核准結果。",
+    "sources": [
+      {
+        "title": "紐西蘭 NCSC｜更新版跨國 Agentic AI 指引",
+        "url": "https://www.ncsc.govt.nz/protect-your-organisation/careful-adoption-of-agentic-ai-services-2/",
+        "locator": "2026-12-14 聯署發布與適用範圍"
+      },
+      {
+        "title": "加拿大資安中心｜同一聯合指引全文",
+        "url": "https://www.cyber.gc.ca/en/guidance/careful-adoption-agentic-ai",
+        "locator": "工具存取、最小權限、監督與維運；場景與驗收門檻為延伸設計"
+      }
+    ]
   }
 ]

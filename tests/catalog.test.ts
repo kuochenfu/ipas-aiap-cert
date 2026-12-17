@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import { certs, subjects, getLevels, getSubjects, getSubject } from "../src/domain/catalog";
 
 describe("catalog", () => {
-  it("兩張證照", () => {
-    expect(certs.map((c) => c.id)).toEqual(["aiap", "aiot"]);
+  it("四張證照", () => {
+    expect(certs.map((c) => c.id)).toEqual(["aiap", "aiot", "3dp", "ise"]);
   });
 
   it("AI 應用規劃師初級2科、中級3科；AIoT 初級2科", () => {
@@ -12,7 +12,11 @@ describe("catalog", () => {
     expect(getSubjects("aiap", "senior")).toHaveLength(3);
     expect(getSubjects("aiot", "junior").map((s) => s.id))
       .toEqual(["aiot-junior-basics", "aiot-junior-iot"]);
-    expect(subjects).toHaveLength(7);
+    expect(getSubjects("3dp", "junior")).toHaveLength(2);
+    expect(getSubjects("3dp", "senior").map((s) => s.code)).toEqual(["L22", "L24", "L25"]);
+    expect(getSubjects("ise", "junior")).toHaveLength(2);
+    expect(getSubjects("ise", "senior")).toHaveLength(2);
+    expect(subjects).toHaveLength(16);
   });
 
   it("AIoT 目前只有初級，AI 應用規劃師有初中級", () => {

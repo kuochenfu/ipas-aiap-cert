@@ -1,0 +1,651 @@
+{
+  "docs": [
+    {
+      "id": "d12",
+      "cards": [
+        {
+          "title": "先畫清雲端責任邊界",
+          "pages": "1–4",
+          "summary": "用一張表把平台、資料、身分與監控分給業者或己方。合約和認證可當證據，仍需核對每項控制實際落在哪一側。",
+          "selfCheck": "若供應商已出具認證，誰仍須管理自己租戶的帳號、權限和備份？"
+        },
+        {
+          "title": "把特權變成有條件的授權",
+          "pages": "5–9",
+          "summary": "高權限依工作情境短時提供，寫清申請、核准、到期與複核。當接入條件改變，設備、身分和業務需求都要重評。",
+          "selfCheck": "可否只透過使用者角色就批准所有遠端管理作業？還需核對哪些條件？"
+        },
+        {
+          "title": "從開發到上線保留可核驗證據",
+          "pages": "10–12",
+          "summary": "對外部軟體或模型建立來源、版本、審查及部署證據。開發階段的查核與上線後的監控有不同目的，不能互相取代。",
+          "selfCheck": "如果只有部署成功的紀錄，還缺哪兩種證據才能說供應鏈治理有效？"
+        },
+        {
+          "title": "風險變動要有新評估",
+          "pages": "13–17",
+          "summary": "業務導入新資料或服務時重畫資料流、列出風險擁有者，並以固定假設比較改善前後的估計成本。殘餘風險仍須簽核和訂複查時間。",
+          "selfCheck": "若新控制的年度費用高於估計可降低的直接損失，還有何種非財務後果值得一併說明？"
+        },
+        {
+          "title": "舊設備與新 AI 服務值得分開設計例外",
+          "pages": "18–20",
+          "summary": "向舊設備提供連線前，先限制通訊範圍並要求時間有界的例外。接入生成式 AI 時，限制讀寫權限、避免機密進入提示，並讓高風險輸出接受人工審查。",
+          "selfCheck": "產線舊設備和 AI 程式都無法立即更換時，哪些資訊有助於為兩者設定不同例外？"
+        }
+      ],
+      "paper": {
+        "entries": [
+          {
+            "number": 1,
+            "answer": "B",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 2,
+            "answer": "D",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 3,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 4,
+            "answer": "ACD",
+            "page": 2,
+            "kind": "multiple"
+          },
+          {
+            "number": 5,
+            "answer": "B",
+            "page": 2,
+            "kind": "single",
+            "group": "題組 1"
+          },
+          {
+            "number": 6,
+            "answer": "C",
+            "page": 3,
+            "kind": "single",
+            "group": "題組 1"
+          },
+          {
+            "number": 7,
+            "answer": "D",
+            "page": 3,
+            "kind": "single",
+            "group": "題組 1"
+          },
+          {
+            "number": 8,
+            "answer": "ABC",
+            "page": 4,
+            "kind": "multiple",
+            "group": "題組 1"
+          },
+          {
+            "number": 9,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 10,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 11,
+            "answer": "C",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 12,
+            "answer": "CD",
+            "page": 5,
+            "kind": "multiple"
+          },
+          {
+            "number": 13,
+            "answer": "D",
+            "page": 6,
+            "kind": "single",
+            "group": "題組 2"
+          },
+          {
+            "number": 14,
+            "answer": "A",
+            "page": 7,
+            "kind": "single",
+            "group": "題組 2"
+          },
+          {
+            "number": 15,
+            "answer": "B",
+            "page": 8,
+            "kind": "single",
+            "group": "題組 2"
+          },
+          {
+            "number": 16,
+            "answer": "AC",
+            "page": 9,
+            "kind": "multiple",
+            "group": "題組 2"
+          },
+          {
+            "number": 17,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 18,
+            "answer": "B",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 19,
+            "answer": "B",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 20,
+            "answer": "AC",
+            "page": 10,
+            "kind": "multiple"
+          },
+          {
+            "number": 21,
+            "answer": "C",
+            "page": 11,
+            "kind": "single",
+            "group": "題組 3"
+          },
+          {
+            "number": 22,
+            "answer": "A",
+            "page": 11,
+            "kind": "single",
+            "group": "題組 3"
+          },
+          {
+            "number": 23,
+            "answer": "D",
+            "page": 12,
+            "kind": "single",
+            "group": "題組 3"
+          },
+          {
+            "number": 24,
+            "answer": "ABD",
+            "page": 12,
+            "kind": "multiple",
+            "group": "題組 3"
+          },
+          {
+            "number": 25,
+            "answer": "C",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 26,
+            "answer": "A",
+            "page": 13,
+            "kind": "single"
+          },
+          {
+            "number": 27,
+            "answer": "B",
+            "page": 13,
+            "kind": "single"
+          },
+          {
+            "number": 28,
+            "answer": "ABD",
+            "page": 13,
+            "kind": "multiple"
+          },
+          {
+            "number": 29,
+            "answer": "A",
+            "page": 14,
+            "kind": "single",
+            "group": "題組 4"
+          },
+          {
+            "number": 30,
+            "answer": "A",
+            "page": 15,
+            "kind": "single",
+            "group": "題組 4"
+          },
+          {
+            "number": 31,
+            "answer": "B",
+            "page": 16,
+            "kind": "single",
+            "group": "題組 4"
+          },
+          {
+            "number": 32,
+            "answer": "AB",
+            "page": 17,
+            "kind": "multiple",
+            "group": "題組 4"
+          },
+          {
+            "number": 33,
+            "answer": "C",
+            "page": 17,
+            "kind": "single"
+          },
+          {
+            "number": 34,
+            "answer": "D",
+            "page": 18,
+            "kind": "single"
+          },
+          {
+            "number": 35,
+            "answer": "B",
+            "page": 18,
+            "kind": "single"
+          },
+          {
+            "number": 36,
+            "answer": "ABC",
+            "page": 18,
+            "kind": "multiple"
+          },
+          {
+            "number": 37,
+            "answer": "A",
+            "page": 18,
+            "kind": "single",
+            "group": "題組 5"
+          },
+          {
+            "number": 38,
+            "answer": "D",
+            "page": 19,
+            "kind": "single",
+            "group": "題組 5"
+          },
+          {
+            "number": 39,
+            "answer": "D",
+            "page": 19,
+            "kind": "single",
+            "group": "題組 5"
+          },
+          {
+            "number": 40,
+            "answer": "AC",
+            "page": 20,
+            "kind": "multiple",
+            "group": "題組 5"
+          }
+        ],
+        "notes": "115 年第 2 梯次中級公告版，應考日 115/08/22。答案欄逐題照錄，單、複選與題組按原卷標記；不提供題幹或附圖轉載。做題時可另開官方 PDF；紙上對答案採答案組合完全一致的「自我檢查」，不是官方複選部分給分或正式成績。若官方另發布疑義更正，以官方最新版本為準。"
+      }
+    },
+    {
+      "id": "d13",
+      "cards": [
+        {
+          "title": "驗證控制落在正確層次",
+          "pages": "1–3",
+          "summary": "用身分驗證確認操作者，再由服務端決定是否允許該人存取該資料。UI 顯示、外層監控和後端授權各有不同作用。",
+          "selfCheck": "身分驗證成功後仍應查哪項授權？能否以只在畫面隱藏按鈕代替？"
+        },
+        {
+          "title": "事件應變先保全與遏止",
+          "pages": "2–5",
+          "summary": "記下發現時間、影響系統、已確認事實及保存位置，並依事先核准的方案保存證據與隔離受影響區域。服務復原另有驗收，不能視同原因已查明。",
+          "selfCheck": "服務可以登入了，但尚未完成事件範圍調查，應如何在狀態欄分開標示？"
+        },
+        {
+          "title": "情資與告警需要現場佐證",
+          "pages": "4–10",
+          "summary": "將告警與正式資產清單、授權異動、時間與影響範圍比對。通報、觀察及確認事件分開保存，便於後續覆核。",
+          "selfCheck": "遇到兩個來源報告相同現象，如何避免重複計算，又不掩蓋真的影響？"
+        },
+        {
+          "title": "工控維運優先守住安全與連續營運",
+          "pages": "11–13、15",
+          "summary": "釐清設備責任和相依網段，任何測試和隔離先確認授權、可接受影響與回復方式；若風險無法接受則停止或改用被動資料。",
+          "selfCheck": "不能中斷的產線設備應先約定哪些停止條件，誰能批准恢復？"
+        },
+        {
+          "title": "時間軸支撐鑑識判斷",
+          "pages": "15–18",
+          "summary": "把記錄依設備、時區和來源對齊，區分觀測、推測與已驗證因果。先保全原始記錄，分析只用工作副本。報告交代缺少的證據與改善優先順序。",
+          "selfCheck": "時間差是不同時區還是真實先後？哪種量測或原始紀錄可用來判定？"
+        },
+        {
+          "title": "供應鏈來源與安全驗收互相補足",
+          "pages": "19–22",
+          "summary": "軟體、憑證和硬體各有風險邊界。以來源可追溯、憑證存取受控及分層驗收為基礎；測試所得是特定環境的證據，不能推論所有組態安全。",
+          "selfCheck": "已完成版本盤點，是否也已證明發布管線的憑證管理與上線行為符合需求？"
+        }
+      ],
+      "paper": {
+        "entries": [
+          {
+            "number": 1,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 2,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 3,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 4,
+            "answer": "AC",
+            "page": 1,
+            "kind": "multiple"
+          },
+          {
+            "number": 5,
+            "answer": "D",
+            "page": 2,
+            "kind": "single",
+            "group": "題組 1"
+          },
+          {
+            "number": 6,
+            "answer": "C",
+            "page": 2,
+            "kind": "single",
+            "group": "題組 1"
+          },
+          {
+            "number": 7,
+            "answer": "B",
+            "page": 3,
+            "kind": "single",
+            "group": "題組 1"
+          },
+          {
+            "number": 8,
+            "answer": "BCD",
+            "page": 3,
+            "kind": "multiple",
+            "group": "題組 1"
+          },
+          {
+            "number": 9,
+            "answer": "C",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 10,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 11,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 12,
+            "answer": "B",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 13,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 14,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 15,
+            "answer": "ACD",
+            "page": 5,
+            "kind": "multiple"
+          },
+          {
+            "number": 16,
+            "answer": "ABD",
+            "page": 5,
+            "kind": "multiple"
+          },
+          {
+            "number": 17,
+            "answer": "C",
+            "page": 6,
+            "kind": "single",
+            "group": "題組 2"
+          },
+          {
+            "number": 18,
+            "answer": "D",
+            "page": 7,
+            "kind": "single",
+            "group": "題組 2"
+          },
+          {
+            "number": 19,
+            "answer": "C",
+            "page": 8,
+            "kind": "single",
+            "group": "題組 2"
+          },
+          {
+            "number": 20,
+            "answer": "BC",
+            "page": 9,
+            "kind": "multiple",
+            "group": "題組 2"
+          },
+          {
+            "number": 21,
+            "answer": "D",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 22,
+            "answer": "A",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 23,
+            "answer": "D",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 24,
+            "answer": "BCD",
+            "page": 10,
+            "kind": "multiple"
+          },
+          {
+            "number": 25,
+            "answer": "B",
+            "page": 11,
+            "kind": "single",
+            "group": "題組 3"
+          },
+          {
+            "number": 26,
+            "answer": "B",
+            "page": 11,
+            "kind": "single",
+            "group": "題組 3"
+          },
+          {
+            "number": 27,
+            "answer": "D",
+            "page": 12,
+            "kind": "single",
+            "group": "題組 3"
+          },
+          {
+            "number": 28,
+            "answer": "ABD",
+            "page": 13,
+            "kind": "multiple",
+            "group": "題組 3"
+          },
+          {
+            "number": 29,
+            "answer": "B",
+            "page": 14,
+            "kind": "single"
+          },
+          {
+            "number": 30,
+            "answer": "C",
+            "page": 14,
+            "kind": "single"
+          },
+          {
+            "number": 31,
+            "answer": "B",
+            "page": 14,
+            "kind": "single"
+          },
+          {
+            "number": 32,
+            "answer": "BC",
+            "page": 15,
+            "kind": "multiple"
+          },
+          {
+            "number": 33,
+            "answer": "A",
+            "page": 15,
+            "kind": "single",
+            "group": "題組 4"
+          },
+          {
+            "number": 34,
+            "answer": "D",
+            "page": 16,
+            "kind": "single",
+            "group": "題組 4"
+          },
+          {
+            "number": 35,
+            "answer": "D",
+            "page": 17,
+            "kind": "single",
+            "group": "題組 4"
+          },
+          {
+            "number": 36,
+            "answer": "ACD",
+            "page": 18,
+            "kind": "multiple",
+            "group": "題組 4"
+          },
+          {
+            "number": 37,
+            "answer": "C",
+            "page": 19,
+            "kind": "single",
+            "group": "題組 5"
+          },
+          {
+            "number": 38,
+            "answer": "D",
+            "page": 20,
+            "kind": "single",
+            "group": "題組 5"
+          },
+          {
+            "number": 39,
+            "answer": "B",
+            "page": 21,
+            "kind": "single",
+            "group": "題組 5"
+          },
+          {
+            "number": 40,
+            "answer": "BC",
+            "page": 22,
+            "kind": "multiple",
+            "group": "題組 5"
+          }
+        ],
+        "notes": "115 年第 2 梯次中級公告版，應考日 115/08/22。答案欄逐題照錄，單、複選與題組按原卷標記；不提供題幹或附圖轉載。做題時可另開官方 PDF；紙上對答案採答案組合完全一致的「自我檢查」，不是官方複選部分給分或正式成績。若官方另發布疑義更正，以官方最新版本為準。"
+      }
+    },
+    {
+      "id": "d14",
+      "cards": [
+        {
+          "title": "115 年度級別與選考判斷",
+          "pages": "7",
+          "summary": "§2.1 的學歷、持初級證書與兩年資安經歷屬建議對象，不是參加考試的強制門檻；可評估是否直接報中級。116 年以新簡章為準。",
+          "selfCheck": "想直接報中級但沒有初級證書：115 年制度是否禁止？"
+        },
+        {
+          "title": "時限、題型及電腦考試",
+          "pages": "8",
+          "summary": "§2.3–2.4：初級兩科，每科 75 分鐘、50 題單選；中級兩科，每科 90 分鐘、40 題，含單複選和附情境題組。兩個級別都在電腦介面作答，有圖題應開圖核對。",
+          "selfCheck": "中級每科平均可分配幾分鐘給一題？作答的圖表及題組為何要一起計時？"
+        },
+        {
+          "title": "初級兩科的評鑑邊界",
+          "pages": "6、9",
+          "summary": "§1.4 與 §2.5：管理概論聚焦管理制度、風險、資料保護與營運持續；技術概論讀網路、系統與應用、安全維運與新興議題。分開出題不代表同一個事件只涉及一科。",
+          "selfCheck": "用同一個故障事件各說出一項技術證據和一項應有的管理責任。"
+        },
+        {
+          "title": "中級兩科的評鑑邊界",
+          "pages": "6、9",
+          "summary": "中級規劃實務要把治理、架構及風險處理落成有責任人的控制；防護實務重視維運、監測、應變及經授權的安全驗證。備考重點是理由、優先順序與可覆核的證據。",
+          "selfCheck": "先用哪一科的思路確定風險擁有者？又用哪一科確定監控和復原有效？"
+        },
+        {
+          "title": "授證門檻和答題自評分開",
+          "pages": "15",
+          "summary": "§4.2：同時報考初級兩科，平均達 70 且各科不低於 60 可授證；不是同時報考則各科達 70。中級規劃、防護兩科都須達 70。每科滿分 100 並取整數；各題配分與複選部分給分算法未於這份簡章明示，不從公告卷推測。",
+          "selfCheck": "若兩科為 65、75，比較 115 年同時報初級與報中級各是否符合授證門檻。"
+        },
+        {
+          "title": "疑義更正與分數保留",
+          "pages": "15、26–27",
+          "summary": "單科達 70 的及格成績可按簡章保留三年度；疑義考題以官方釋覆為準，可能改答案、認可多個合理選項或整題給分。不得把某題釋覆視作所有複選題的通用計分方式。",
+          "selfCheck": "原卷答案與較新正式釋覆不同時，你要以哪份為準，如何記錄版本？"
+        }
+      ]
+    }
+  ]
+}

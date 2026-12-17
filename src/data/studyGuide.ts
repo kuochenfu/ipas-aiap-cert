@@ -1,4 +1,5 @@
 import type { StudyNotesBySubject, SubjectStudyGuide } from "./types";
+import { expansionGuides } from "./expansion";
 
 export const studyGuides: SubjectStudyGuide[] = [
   {
@@ -469,7 +470,7 @@ export const getStudyGuide = (
   subjectId: string,
   notesBySubject?: StudyNotesBySubject,
 ): SubjectStudyGuide | undefined => {
-  const guide = studyGuides.find((item) => item.subjectId === subjectId);
+  const guide = [...studyGuides, ...expansionGuides].find((item) => item.subjectId === subjectId);
   if (!guide) return undefined;
   return {
     ...guide,

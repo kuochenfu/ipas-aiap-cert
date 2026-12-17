@@ -51,7 +51,7 @@ const STUDY_LAST_KEY = "ipas-aiap-study-last";
 
 export type StudyLast = { cert?: Cert; nodes: Partial<Record<Cert, string>> };
 
-const isCert = (value: unknown): value is Cert => value === "aiap" || value === "aiot";
+const isCert = (value: unknown): value is Cert => value === "aiap" || value === "aiot" || value === "3dp" || value === "ise";
 
 export const loadStudyLast = (): StudyLast => {
   try {

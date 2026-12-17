@@ -58,7 +58,7 @@ describe("五科的評鑑節點回填", () => {
     };
     for (const subjectId of ALL) {
       for (const node of allNodes[subjectId]) {
-        expect(node.code.startsWith(prefix[subjectId]), `${node.code} @ ${subjectId}`).toBe(true);
+        expect(node.code.startsWith(prefix[subjectId] ?? subjectId.toUpperCase() + "."), `${node.code} @ ${subjectId}`).toBe(true);
       }
     }
   });

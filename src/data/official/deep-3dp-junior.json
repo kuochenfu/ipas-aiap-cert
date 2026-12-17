@@ -1,0 +1,1436 @@
+{
+  "docs": [
+    {
+      "id": "d01",
+      "cards": [
+        {
+          "pages": "5",
+          "title": "考試地圖",
+          "summary": "以原理、成型技術、設備安全三部分建立複習順序。",
+          "selfCheck": "你能寫出三項主題與實際用途嗎？"
+        },
+        {
+          "pages": "6–11",
+          "title": "製程分類",
+          "summary": "按送料方式與材料結合機理分類，不靠品牌辨認製程。",
+          "selfCheck": "兩種粉末製程要如何依結合方式區分？"
+        },
+        {
+          "pages": "12–80",
+          "title": "成型原理與選型",
+          "summary": "連結原料、能量、支撐與後處理，再依零件尺寸和用途做選擇。",
+          "selfCheck": "粉末承托和樹脂表面的優點各解決什麼不同需求？"
+        },
+        {
+          "title": "光聚合固化（VPP）",
+          "pages": "12–22",
+          "summary": "光源選擇性固化槽內樹脂。掃描與面曝光決定一層如何形成；評估細節時還要看像素、光學擴散、樹脂及加工後變化，不能只看螢幕規格。",
+          "selfCheck": "雷射掃描、投影與遮罩面曝各自怎麼形成一層？"
+        },
+        {
+          "title": "材料擠製成型（MEX）",
+          "pages": "22–36",
+          "summary": "比較送絲、熔融、擠出、機構定位及冷卻。材料能擠出不等於製件可靠：層間結合、方向、環境溫度與支撐也會左右結果。",
+          "selfCheck": "若外殼能印出但卡扣沿層裂開，應先核對哪些條件？"
+        },
+        {
+          "title": "材料噴印與黏著劑噴印（MJT／BJT）",
+          "pages": "37–53",
+          "summary": "兩者都有液滴，但噴的是工件材料或粉末床黏著劑，不能只看噴頭外形。粉體鋪層、液滴落點及後處理的影響也不同。",
+          "selfCheck": "噴印的是黏著劑，工件主體來自別處，如何辨別製程家族？"
+        },
+        {
+          "title": "粉末床熔融（PBF）",
+          "pages": "54–64",
+          "summary": "熱源作用於粉末床；選型比較材料、熱源、腔體條件和精度。未熔粉的作用、金屬支撐或後處理依工法而異。",
+          "selfCheck": "為何同為粉末床工法，不能假定都不需要支撐或後處理？"
+        },
+        {
+          "title": "直接能量沉積與薄片疊層（DED／SHL）",
+          "pages": "65–75",
+          "summary": "DED 把材料送進作用區域並沉積，可用於局部增材；SHL 由逐層片材接合並形成外形。依工件規格比較進料、局部加工能力及完成後需不需要精加工。",
+          "selfCheck": "修補既有零件的局部缺損時，哪項能力比單看成形速度更重要？"
+        },
+        {
+          "pages": "81–92",
+          "title": "設備安全",
+          "summary": "分辨熱、運動、光、粉末和化學暴露，依設備手冊和安全資料表處理。",
+          "selfCheck": "一般護目鏡可否代替指定光源防護？"
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "cards": [
+        {
+          "pages": "5",
+          "title": "考試地圖",
+          "summary": "本考科分模型處理、製程參數與材料；三者都會影響成品。",
+          "selfCheck": "壁厚不足與線材吸濕屬哪個主題？"
+        },
+        {
+          "pages": "6",
+          "title": "概要",
+          "summary": "從功能及公差出發，決定模型、製程和驗收條件。",
+          "selfCheck": "展示原型和裝配治具的驗收如何不同？"
+        },
+        {
+          "pages": "7–22",
+          "title": "模型與檔案",
+          "summary": "區分原始 CAD 曲面與網格近似；匯入時比對單位、封閉性和三角面解析度。",
+          "selfCheck": "模型圓滑而切層有折線，先改網格或層高？"
+        },
+        {
+          "pages": "23–57",
+          "title": "前處理與支撐",
+          "summary": "擺位會同時改變層間強度、支撐痕跡與耗材；用預覽看懸垂和可能阻塞的流路。",
+          "selfCheck": "如何比較兩種姿態的受力和支撐位置？"
+        },
+        {
+          "pages": "58–78",
+          "title": "製程參數",
+          "summary": "擠製聚焦走線、供料和溫度；下照式光固化另留意曝光與抬升分離。",
+          "selfCheck": "兩種製程的首層附著問題如何分流？"
+        },
+        {
+          "pages": "79–94",
+          "title": "後處理與安全",
+          "summary": "分清清洗、二次固化和機械整修，依材料規範管理溶劑、個人防護與廢棄物。",
+          "selfCheck": "工件表面有未固化樹脂時應先查看什麼規程？"
+        },
+        {
+          "pages": "95–123",
+          "title": "缺陷診斷",
+          "summary": "先分辨翹曲、供料不足、橋接和曝光異常，再控制單一參數比較。",
+          "selfCheck": "只提高噴嘴溫度能否排除翹曲的所有原因？"
+        },
+        {
+          "pages": "124–156",
+          "title": "材料類型與特性",
+          "summary": "比較線材的吸濕、熔融與機械特性，以及樹脂的反應、流動和後固化需求。",
+          "selfCheck": "為什麼換柔性線材要連供料路徑一起檢查？"
+        },
+        {
+          "pages": "157–167",
+          "title": "材料選擇與應用",
+          "summary": "以負載和使用環境選材，再依製程相容性和試片實測確認。",
+          "selfCheck": "耐熱樣件可否只比較熔點？"
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "cards": [
+        {
+          "pages": "1–3",
+          "title": "成型機制",
+          "summary": "歸納光源、材料輸送與固定機制，再比對 VPP、MJT、DED、PBF。",
+          "selfCheck": "如何區分鋪粉後熔融與送粉時熔融？"
+        },
+        {
+          "pages": "4–6",
+          "title": "從設備追到製程",
+          "summary": "將黏結、後處理、斷料偵測、下照式成型放回各自製程，避免只背工具名稱。",
+          "selfCheck": "同樣附著失效，如何判別供料問題或曝光問題？"
+        },
+        {
+          "pages": "7–9",
+          "title": "應用與安全",
+          "summary": "將製程選型、工作環境與後處理分開；第50題的部分選項在第9頁。",
+          "selfCheck": "不改材料時，可以先調哪些安全和環境控制？"
+        }
+      ],
+      "paper": {
+        "entries": [
+          {
+            "number": 1,
+            "answer": "D",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 2,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 3,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 4,
+            "answer": "B",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 5,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 6,
+            "answer": "D",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 7,
+            "answer": "C",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 8,
+            "answer": "B",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 9,
+            "answer": "A",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 10,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 11,
+            "answer": "C",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 12,
+            "answer": "A",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 13,
+            "answer": "A",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 14,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 15,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 16,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 17,
+            "answer": "A",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 18,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 19,
+            "answer": "A",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 20,
+            "answer": "B",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 21,
+            "answer": "C",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 22,
+            "answer": "B",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 23,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 24,
+            "answer": "C",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 25,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 26,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 27,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 28,
+            "answer": "D",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 29,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 30,
+            "answer": "D",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 31,
+            "answer": "D",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 32,
+            "answer": "D",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 33,
+            "answer": "D",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 34,
+            "answer": "D",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 35,
+            "answer": "D",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 36,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 37,
+            "answer": "A",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 38,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 39,
+            "answer": "B",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 40,
+            "answer": "D",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 41,
+            "answer": "C",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 42,
+            "answer": "C",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 43,
+            "answer": "C",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 44,
+            "answer": "B",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 45,
+            "answer": "D",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 46,
+            "answer": "B",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 47,
+            "answer": "A",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 48,
+            "answer": "B",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 49,
+            "answer": "C",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 50,
+            "answer": "D",
+            "page": 8,
+            "kind": "single"
+          }
+        ],
+        "notes": "核對官方 PDF 左側答案欄。頁碼為題號所在的 PDF 實體頁；題文、附圖與可能的跨頁選項請回原卷閱讀。第 50 題部分選項在第 9 頁。"
+      }
+    },
+    {
+      "id": "d04",
+      "cards": [
+        {
+          "pages": "1–4",
+          "title": "曝光、翹曲與模型",
+          "summary": "先整理缺陷成因，再看切層與網格，第19、20題共用情境。",
+          "selfCheck": "能不能從模型網格直接推知最終尺寸誤差？"
+        },
+        {
+          "pages": "5–8",
+          "title": "材料與裝配",
+          "summary": "讀圖時先標出支撐、方向、受力與配合間隙，再選對流程。",
+          "selfCheck": "孔軸需要滑動配合時如何設計試片？"
+        },
+        {
+          "pages": "9–12",
+          "title": "異常與後處理",
+          "summary": "按材料、溫度、供料、清洗和曝光重組錯題；別把需要個人防護的化學品當一般耗材。",
+          "selfCheck": "同一缺陷有兩個可能原因時，如何設計對照？"
+        }
+      ],
+      "paper": {
+        "entries": [
+          {
+            "number": 1,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 2,
+            "answer": "B",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 3,
+            "answer": "D",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 4,
+            "answer": "D",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 5,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 6,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 7,
+            "answer": "A",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 8,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 9,
+            "answer": "C",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 10,
+            "answer": "D",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 11,
+            "answer": "D",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 12,
+            "answer": "A",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 13,
+            "answer": "D",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 14,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 15,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 16,
+            "answer": "B",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 17,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 18,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 19,
+            "answer": "A",
+            "page": 4,
+            "kind": "single",
+            "group": "第 19–20 題共用情境"
+          },
+          {
+            "number": 20,
+            "answer": "D",
+            "page": 4,
+            "kind": "single",
+            "group": "第 19–20 題共用情境"
+          },
+          {
+            "number": 21,
+            "answer": "B",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 22,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 23,
+            "answer": "D",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 24,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 25,
+            "answer": "B",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 26,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 27,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 28,
+            "answer": "B",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 29,
+            "answer": "C",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 30,
+            "answer": "D",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 31,
+            "answer": "B",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 32,
+            "answer": "A",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 33,
+            "answer": "B",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 34,
+            "answer": "A",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 35,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 36,
+            "answer": "C",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 37,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 38,
+            "answer": "A",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 39,
+            "answer": "B",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 40,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 41,
+            "answer": "D",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 42,
+            "answer": "A",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 43,
+            "answer": "C",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 44,
+            "answer": "C",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 45,
+            "answer": "C",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 46,
+            "answer": "D",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 47,
+            "answer": "A",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 48,
+            "answer": "B",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 49,
+            "answer": "C",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 50,
+            "answer": "A",
+            "page": 12,
+            "kind": "single"
+          }
+        ],
+        "notes": "核對官方 PDF 左側答案欄。頁碼為題號所在的 PDF 實體頁；題文、附圖與可能的跨頁選項請回原卷閱讀。"
+      }
+    },
+    {
+      "id": "d05",
+      "cards": [
+        {
+          "pages": "1–4",
+          "title": "光學及製程用途",
+          "summary": "比對光源、真空、溫控及沉積機制，區分成型基本原理與應用。",
+          "selfCheck": "「使用雷射」能否唯一決定製程類別？"
+        },
+        {
+          "pages": "5–8",
+          "title": "設備與粉末考點",
+          "summary": "區分噴頭、加熱模組、黏結液與粉末鋪層，理解支撐和後段固化。",
+          "selfCheck": "為何金屬粉末本身不能取代所有支撐用途？"
+        },
+        {
+          "pages": "9–11",
+          "title": "操作流程與讀圖",
+          "summary": "對照示意圖和尺寸題判斷實際加工，先確認動作順序與必要防護。",
+          "selfCheck": "示意圖中如何辨認能量、材料與成型區？"
+        }
+      ],
+      "paper": {
+        "entries": [
+          {
+            "number": 1,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 2,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 3,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 4,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 5,
+            "answer": "D",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 6,
+            "answer": "B",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 7,
+            "answer": "A",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 8,
+            "answer": "A",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 9,
+            "answer": "C",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 10,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 11,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 12,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 13,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 14,
+            "answer": "B",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 15,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 16,
+            "answer": "D",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 17,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 18,
+            "answer": "D",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 19,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 20,
+            "answer": "C",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 21,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 22,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 23,
+            "answer": "C",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 24,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 25,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 26,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 27,
+            "answer": "A",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 28,
+            "answer": "B",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 29,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 30,
+            "answer": "D",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 31,
+            "answer": "D",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 32,
+            "answer": "B",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 33,
+            "answer": "B",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 34,
+            "answer": "D",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 35,
+            "answer": "A",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 36,
+            "answer": "D",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 37,
+            "answer": "C",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 38,
+            "answer": "A",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 39,
+            "answer": "C",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 40,
+            "answer": "B",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 41,
+            "answer": "C",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 42,
+            "answer": "C",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 43,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 44,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 45,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 46,
+            "answer": "A",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 47,
+            "answer": "D",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 48,
+            "answer": "D",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 49,
+            "answer": "C",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 50,
+            "answer": "D",
+            "page": 11,
+            "kind": "single"
+          }
+        ],
+        "notes": "核對官方 PDF 左側答案欄。頁碼為題號所在的 PDF 實體頁；題文、附圖與可能的跨頁選項請回原卷閱讀。"
+      }
+    },
+    {
+      "id": "d06",
+      "cards": [
+        {
+          "pages": "1–4",
+          "title": "曝光、熱性質和檔案",
+          "summary": "將切層設定、工件缺陷、材料熱性質與 STL 分成不同診斷路徑。",
+          "selfCheck": "孔位偏小時如何區分是網格還是製程造成？"
+        },
+        {
+          "pages": "5–8",
+          "title": "幾何前處理與作業安全",
+          "summary": "把裝配、尺寸誤差、熱堆積與樹脂安全分開；調整之前先看原卷圖。",
+          "selfCheck": "內外徑偏差方向相反時能否只做比例補償？"
+        },
+        {
+          "pages": "9–13",
+          "title": "選材與原圖判讀",
+          "summary": "留意臨時支撐、耐熱、固化與供料的條件；遇到後段設備示意圖回原卷確認。",
+          "selfCheck": "只知道完成件耐彎，是否足以確定材料與成型法？"
+        }
+      ],
+      "paper": {
+        "entries": [
+          {
+            "number": 1,
+            "answer": "D",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 2,
+            "answer": "B",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 3,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 4,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 5,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 6,
+            "answer": "C",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 7,
+            "answer": "A",
+            "page": 1,
+            "kind": "single"
+          },
+          {
+            "number": 8,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 9,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 10,
+            "answer": "C",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 11,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 12,
+            "answer": "D",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 13,
+            "answer": "B",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 14,
+            "answer": "B",
+            "page": 2,
+            "kind": "single"
+          },
+          {
+            "number": 15,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 16,
+            "answer": "D",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 17,
+            "answer": "C",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 18,
+            "answer": "A",
+            "page": 3,
+            "kind": "single"
+          },
+          {
+            "number": 19,
+            "answer": "A",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 20,
+            "answer": "B",
+            "page": 4,
+            "kind": "single"
+          },
+          {
+            "number": 21,
+            "answer": "C",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 22,
+            "answer": "C",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 23,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 24,
+            "answer": "A",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 25,
+            "answer": "B",
+            "page": 5,
+            "kind": "single"
+          },
+          {
+            "number": 26,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 27,
+            "answer": "A",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 28,
+            "answer": "C",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 29,
+            "answer": "D",
+            "page": 6,
+            "kind": "single"
+          },
+          {
+            "number": 30,
+            "answer": "A",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 31,
+            "answer": "A",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 32,
+            "answer": "A",
+            "page": 7,
+            "kind": "single"
+          },
+          {
+            "number": 33,
+            "answer": "B",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 34,
+            "answer": "D",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 35,
+            "answer": "A",
+            "page": 8,
+            "kind": "single"
+          },
+          {
+            "number": 36,
+            "answer": "D",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 37,
+            "answer": "A",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 38,
+            "answer": "C",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 39,
+            "answer": "B",
+            "page": 9,
+            "kind": "single"
+          },
+          {
+            "number": 40,
+            "answer": "C",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 41,
+            "answer": "A",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 42,
+            "answer": "B",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 43,
+            "answer": "C",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 44,
+            "answer": "D",
+            "page": 10,
+            "kind": "single"
+          },
+          {
+            "number": 45,
+            "answer": "C",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 46,
+            "answer": "A",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 47,
+            "answer": "B",
+            "page": 11,
+            "kind": "single"
+          },
+          {
+            "number": 48,
+            "answer": "A",
+            "page": 12,
+            "kind": "single"
+          },
+          {
+            "number": 49,
+            "answer": "C",
+            "page": 13,
+            "kind": "single"
+          },
+          {
+            "number": 50,
+            "answer": "C",
+            "page": 13,
+            "kind": "single"
+          }
+        ],
+        "notes": "核對官方 PDF 左側答案欄。頁碼為題號所在的 PDF 實體頁；題文、附圖與可能的跨頁選項請回原卷閱讀。"
+      }
+    }
+  ]
+}

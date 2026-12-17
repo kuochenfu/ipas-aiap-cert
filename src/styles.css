@@ -1031,3 +1031,18 @@ button.code-exam { font: inherit; font-size: var(--fs-xs); border: 1px solid var
   .code-more > summary:hover { text-decoration: underline; }
   .ml-node-link:hover, .ml-chip:hover, button.code-exam:hover { border-color: var(--accent); background: var(--accent-soft); }
 }
+
+/* 官方資料導讀與原卷答題卡 */
+.official-desk { display: grid; gap: 12px; overflow-wrap: anywhere; }
+.official-desk p, .official-desk h2, .official-desk h3 { margin: 0; }
+.official-desk a { text-decoration: underline; text-underline-offset: .15em; }
+.official-group { display: grid; gap: 8px; margin-block: 6px; }
+.official-group h2 { font-size: 1.1rem; }
+.official-doc-card { width: 100%; }
+.official-study-card, .official-answer-row { border: 1px solid var(--border); border-radius: 12px; padding: 12px; display: grid; gap: 8px; }
+.official-cards, .official-paper, .official-answer-list { display: grid; gap: 10px; }
+.official-study-card details summary { cursor: pointer; text-decoration: underline; }
+.official-study-card details p { margin-top: 8px; }
+.official-actions, .official-options { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.official-options button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-tint); }
+.official-options button { min-width: 44px; justify-content: center; }

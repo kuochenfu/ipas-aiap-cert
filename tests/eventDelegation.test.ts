@@ -15,7 +15,8 @@ import { join } from "node:path";
  */
 
 const root = join(__dirname, "..");
-const renderSource = readFileSync(join(root, "src", "ui", "render.ts"), "utf8");
+const renderSource = ["render.ts", "official.ts"]
+  .map((file) => readFileSync(join(root, "src", "ui", file), "utf8")).join("\n");
 const mainSource = readFileSync(join(root, "src", "main.ts"), "utf8");
 
 /**
@@ -57,7 +58,7 @@ describe("事件委派", () => {
     expect(listened.size).toBeGreaterThan(5);
   });
 
-  it("render.ts 輸出的每一個可點擊 data-* 都在委派清單裡", () => {
+  it("頁面渲染輸出的每一個可點擊 data-* 都在委派清單裡", () => {
     const missing = [...emitted].filter((attribute) => !listened.has(attribute)).sort();
     expect(missing, `這些屬性點了不會有反應：${missing.join("、")}`).toEqual([]);
   });
